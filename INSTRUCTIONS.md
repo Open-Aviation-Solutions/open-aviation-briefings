@@ -42,9 +42,18 @@ kept in sync with the `VALE_VERSION` env var in `.github/workflows/ci.yml`,
 which is how CI installs Vale on the runner directly.
 
 The container bind-mounts the repo (so edits and `node_modules` live on the
-host as usual) and forwards the Astro dev server on port **4324**. Rootless
-podman keeps host file ownership automatically; under rootful docker the
-container runs as the host user for the same reason. The image rebuilds
+host as usual) and forwards the Astro dev server on port **4324**. The
+Makefile asks the engine whether it is rootless (`info`) and picks the user
+accordingly, so it works with any of:
+
+- **Rootless podman** or **rootless docker**: the container's root already maps
+  to the host user, so files keep host ownership and no `--user` is passed.
+  (Passing `--user UID:GID` here would map to an unrelated sub-uid that can't
+  write to the working tree, failing `npm install` with `EACCES`.)
+- **Rootful docker**: the container runs as the host user (`--user UID:GID`) to
+  avoid root-owned files in the working tree.
+
+The image rebuilds
 automatically when the `Dockerfile` changes (tracked via a `.image.stamp`
 file); `touch Dockerfile` forces a rebuild.
 
