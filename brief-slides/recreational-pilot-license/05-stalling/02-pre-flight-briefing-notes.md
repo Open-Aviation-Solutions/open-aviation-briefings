@@ -30,7 +30,7 @@ Before the lesson, read the sections that follow, then come back here: note *you
 
 # Using these notes
 
-The theory (parts 1 and 2) is done and the student knows today involves intentional stalling — that can make this the briefing where nerves are highest. Keep it to about **15–20 minutes** at the whiteboard, working interactively: **ask, draw, and listen** rather than present. The two safety-critical pieces — the **HASELL check** and the **recovery sequence** — are the heart of this briefing; the student should be able to say both back to you before you walk to the aircraft.
+The pre-lesson workbook and the theory brief are done, and the student knows today involves intentional stalling — that can make this the briefing where nerves are highest. Keep it to about **15–20 minutes** at the whiteboard, working interactively: **ask, draw, and listen** rather than present. The two safety-critical pieces — the **HASELL check** and the **recovery sequence** — are the heart of this briefing; the student should be able to say both back to you before you walk to the aircraft.
 
 **The components** (choose your own order on the planning page):
 
