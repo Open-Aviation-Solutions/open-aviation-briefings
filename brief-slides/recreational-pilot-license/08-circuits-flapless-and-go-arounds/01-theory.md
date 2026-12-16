@@ -111,7 +111,7 @@ These map to CASA lesson-8 elements A4.3, A4.4, NTS1.1, NTS1.3, NTS2.1 and the u
 # First — your workbook
 
 - **Why do we normally use flap** for the approach? Name the **four** things it gives us.
-- Name the **five** things that make an approach **stabilised**, and the height by which they must be met.
+- Name the **seven** criteria the AFH gives for a **stabilised** approach, and the height by which they must be met.
 - The **go-around actions**, in order — and what your POH's go-around checklist adds.
 - Any questions about the workbook?
 
@@ -123,8 +123,8 @@ This is the revision element for the lesson — it revises the pre-lesson workbo
 
 Answers to listen for (AFH Ch 9):
 - Flap (p. 9-1): more **lift**, so a lower stall speed and a slower approach and landing; more **drag**, so a **steeper** approach path; better **visibility** from a lower nose attitude; and a **shorter landing roll**. From their POH: the stall speed flaps up and with full flap.
-- Stabilised approach (p. 9-6): glide path, heading (alignment with the centreline), airspeed (within +10/−5 kt of the approach speed), configuration, and descent rate, by 500 ft above the aerodrome in VMC, with an immediate go-around if it becomes unstable below 300 ft. Plus, from the VFRG (p. 249), the runway is clear.
-- Go-around (pp. 9-11 and 9-12): Power, Attitude & Flap, Trim — the AFH says Power, Attitude, Configuration, in the same order. Check their POH answer (flap setting and speed) against the POH: it's the one they'll fly today.
+- Stabilised approach (p. 9-6): glide path, heading (alignment with the centreline), airspeed (within +10/−5 kt of the approach speed), configuration, descent rate, power setting, and briefings and checklists, by 500 ft above the aerodrome in VMC, with an immediate go-around if it becomes unstable below 300 ft. Plus, from the VFRG (p. 249), the runway is clear.
+- Go-around (pp. 9-11 and 9-12): Power, Attitude & Flap, Trim — the AFH says Power, Attitude, Configuration, and sets the climb attitude and a rough trim before the flap comes up. Check their POH answer (the order, flap setting and speed) against the POH: its order is the one they'll fly today.
 
 If the workbook wasn't done, take a few extra minutes here to cover it verbally rather than skip it — the slides ahead assume it.
 
@@ -236,7 +236,7 @@ A short recap of workbook topic 2: ask the student for the gates before revealin
 
 CASA NTS1.3 (assess situations and make decisions) is graded across this lesson. The pedagogy: give the student firm, repeatable gates so the decision is rule-based, not a judgement call made under pressure.
 
-AFH Ch 9, p. 9-6 (stabilised approach): glide path, heading (our "alignment"), airspeed (+10/−5 kt of the approach speed), configuration and descent rate; go around if not stabilised by 500 ft above the aerodrome in VMC, and at once if it becomes unstable below 300 ft. The runway clear is the VFRG's final-leg check (p. 249). The VFRG (p. 246) also has the turn onto final completed by at least 500 ft, so that most aircraft can be stabilised. Reinforce that a stabilised-approach standard removes the temptation to "save" a poor approach — including the flatter flapless one.
+AFH Ch 9, p. 9-6 (stabilised approach) lists seven criteria: glide path, heading (our "alignment"), airspeed (+10/−5 kt of the approach speed), configuration, descent rate, power setting, and briefings and checklists. The gates are the first five, the ones the student can see and check on final. Briefings and checklists are completed "prior to initiating the approach", so they are done before final. The power setting is how the glide path and airspeed are held, and is higher than usual on the flapless approach. The AFH itself says to "focus on the elements that lead to a stabilized approach rather than the order of the elements or the insistence on meeting all of the approach criteria". Go around if not stabilised by 500 ft above the aerodrome in VMC, and at once if it becomes unstable below 300 ft. The runway clear is the VFRG's final-leg check (p. 249). The VFRG (p. 246) also has the turn onto final completed by at least 500 ft, so that most aircraft can be stabilised. Reinforce that a stabilised-approach standard removes the temptation to "save" a poor approach — including the flatter flapless one.
 
 AFH pp. 9-10 and 9-11 name the two reasons pilots delay a go-around: landing expectancy, and pride. Ask the student which one they picked for themselves in the workbook.
 
@@ -249,8 +249,10 @@ AFH pp. 9-10 and 9-11 name the two reasons pilots delay a go-around: landing exp
 **From your workbook** — say them aloud, then check:
 
 1. **Power** — full, smoothly; carb heat cold (if fitted); balance with rudder.
-2. **Attitude & Flap** — stop the descent, hold about level to the flap-down climb speed, flap up **progressively** to the go-around setting.
-3. **Trim** — expect a large trim change as the flap comes up.
+2. **Attitude & Flap** — stop the descent, hold about level to the flap-down climb speed, then flap up **progressively** to the go-around setting, adjusting to a normal **climb attitude**.
+3. **Trim** — with a **positive rate of climb** established, trim for the climb.
+
+Your POH's order is the one to fly.
 
 > Power · Attitude & Flap · Trim — it can be a large trim change as the flap comes up; trim it off.
 
@@ -258,7 +260,7 @@ AFH pp. 9-10 and 9-11 name the two reasons pilots delay a go-around: landing exp
 
 A recap of workbook topic 3. Have the student say the actions aloud with their hands on imaginary controls before revealing the slide, and check their POH's go-around checklist answer: the flap setting and climb speed for the aeroplane we'll fly today.
 
-CASA A4.3 (conduct a missed approach). FIM Ch 12: apply take-off power, hold level until the recommended flaps-down climb speed, raise flap to optimum, then at a safe height/speed raise flap fully and resume a normal climb. Warn of the large trim change. AFH pp. 9-11 and 9-12 call the same order Power, Attitude, Configuration, with a rough trim as part of the attitude, and warn that the nose rises and yaws as the power comes on.
+CASA A4.3 (conduct a missed approach). FIM Ch 12: apply take-off power, hold level until the recommended flaps-down climb speed, raise flap to optimum, then at a safe height/speed raise flap fully and resume a normal climb. Warn of the large trim change. AFH pp. 9-11 and 9-12 call the principles Power, Attitude, Configuration, set the climb attitude and a rough trim before the flap comes up, and warn that the nose rises and yaws as the power comes on.
 
 Sequence the flap retraction with the aircraft type — full flap to a stage, then clean up in steps as speed and height allow.
 
@@ -270,12 +272,12 @@ TODO image: a profile of the go-around from the decision point to the climb-out,
 
 # Flying the go-around safely
 
-- Climb on the **extended runway centreline** — do not turn until at a safe height.
+- **Which way:** at a controlled aerodrome, climb on the **runway track** unless ERSA or obstacles require otherwise (VFRG p. 280). At a non-controlled one, **manoeuvre to keep traffic in sight** — right, left or on the centreline (VFRG p. 249).
 - **Allow for wind** during the go-around and rejoin.
 - **Avoid wake turbulence** — propeller wash, rotor wash or jet blast from the aircraft ahead; stay at or above its path and rejoin upwind of it.
 - **Prioritise: aviate, navigate, communicate** — fly the aeroplane and climb first; make the radio call once safely climbing; re-enter on **crosswind**.
 
-> Centreline, climb, clean up — then talk, then turn. The wing needs you before the radio does.
+> Climb, clean up, keep the traffic in sight — then talk. The wing needs you before the radio does.
 
 <!--
 
@@ -283,7 +285,7 @@ A4.3 (e)(f)(g): after-take-off actions, wind allowance, wake-turbulence avoidanc
 
 A common error is reaching for the radio before the aeroplane is climbing — name it. A busy circuit means a go-around puts you back into traffic, so lookout and the radio call matter (NTS2, situational awareness).
 
-Where the reading differs: the student read the VFRG's go-around paragraph (p. 249) in the workbook. It says to manoeuvre to keep other traffic in sight and keep a safe distance from it, which "may involve manoeuvring to the right, left or maintaining the runway centreline", and its figure shows an aircraft moving to the side of the runway to keep traffic on it in sight. At a controlled aerodrome, the go-around from a visual approach is initially on the runway track unless ERSA says otherwise (VFRG p. 280). Expect the question, and say how the centreline bullet applies at your aerodrome.
+Where the reading differs: the student read the VFRG's go-around paragraph (p. 249) in the workbook. It says to manoeuvre to keep other traffic in sight and keep a safe distance from it, which "may involve manoeuvring to the right, left or maintaining the runway centreline", and its figure shows an aircraft moving to the side of the runway to keep traffic on it in sight. At a controlled aerodrome, "Except as specified in ERSA for specific aerodromes", the aircraft going around from a visual approach in VMC "must initially climb on the runway track, remain visual and await ATC instructions", and "If the aircraft cannot clear obstacles on runway track, the aircraft may turn" (VFRG p. 280). Say how this applies at your aerodrome.
 
 -->
 
@@ -367,7 +369,7 @@ Underpinning knowledge: "causes of loss of control of aeroplane on landing" [A4 
 | **Flapless — why** | Flap failure, strong/gusty crosswind, or practice. Not an emergency. |
 | **Flapless — how** | Flatter path, higher speed, flown with power. Longer float, longer landing distance. |
 | **Go-around decision** | Every approach may not land. Gates: glide path, alignment, speed, configuration, descent rate, runway clear. |
-| **Go-around actions** | Full power · Attitude · Flap up progressively · Climb & re-trim. Centreline, then turn. |
+| **Go-around actions** | Full power · Attitude · Flap up progressively · Climb & re-trim. Runway track (controlled) or keep traffic in sight (non-controlled). |
 | **Priority** | Aviate → Navigate → Communicate. Fly first, talk later. |
 | **Wake turbulence** | Stay at/above the path ahead; avoid prop/rotor wash and jet blast. |
 | **Baulked landing** | Go around without hesitation; don't pitch into the ground; level then climb before flap up. |

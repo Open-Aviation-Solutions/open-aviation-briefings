@@ -69,12 +69,12 @@ Write the aim on the board — these all hang off *deciding not to land*.
 
 1. **Consolidation circuit(s)** — normal approach and landing, student flying as much as ready
 2. **Flapless approach and landing** — draw the flatter path beside the normal one; higher speed, power on, longer float, longer roll
-3. **Go-around in the air** — abandon a stable approach before the flare, climb on the centreline
+3. **Go-around in the air** — abandon a stable approach before the flare, climb away on runway track (controlled) or keeping traffic in sight (non-controlled)
 4. **Baulked landing recovery** — go around from a deliberately high hold-off or a bounce
 
 **Ask** — "What are the go-around actions, in order?"
 
-**Expect** — *Full power → Attitude (arrest descent, climb) → Flap up progressively → Climb and re-trim*, on the extended centreline. If this doesn't come back cleanly, build it on the board now — it's the backbone of the flight.
+**Expect** — *Full power → Attitude (arrest descent, climb) → Flap up progressively → Climb and re-trim*, on runway track at a controlled aerodrome unless ERSA or obstacles require otherwise, or manoeuvring to keep traffic in sight at a non-controlled one (VFRG pp. 280 and 249). If this doesn't come back cleanly, build it on the board now — it's the backbone of the flight.
 
 ---
 
@@ -114,11 +114,11 @@ This lesson's emphasis: **the go-around is the default**, and today the circuit 
 
 **Expect** — there is no cut-off — on final, in the flare, even after a bounce — but the lower and slower you are, the more demanding it is, so decide **early**.
 
-**Rehearse** — walk through the go-around actions aloud together, then the baulked-landing version: full power, **don't pitch into the ground**, level then climb, flap up in stages, centreline. Rehearsing it on the ground means the first real one in the air is **not a surprise**.
+**Rehearse** — walk through the go-around actions aloud together, then the baulked-landing version: full power, **don't pitch into the ground**, level then climb, flap up in stages, keep traffic in sight. Rehearsing it on the ground means the first real one in the air is **not a surprise**.
 
 **Ask** — "On a go-around, what's our first radio priority?"
 
-**Expect** — *fly first* — aviate, navigate, **then** communicate; climb on the centreline and keep the lookout going before reaching for the radio.
+**Expect** — *fly first* — aviate, navigate, **then** communicate; climb away, keeping traffic in sight, and keep the lookout going before reaching for the radio.
 
 > A go-around is a **well-flown outcome**, not a failure. We'll make it routine today so it's never a shock.
 
@@ -132,7 +132,7 @@ Quick recap as you pack up the whiteboard:
 
 - A landing is a **decision** — if it isn't stable, go around
 - Flapless: **flatter, faster, power on** — longer float and landing roll
-- Go-around: **full power · attitude · flap up · climb** — centreline, then turn
+- Go-around: **full power · attitude · flap up · climb** — runway track (controlled) or keep traffic in sight (non-controlled)
 - Baulked landing: go around **without hesitation**, don't fly back into the ground
 
 Confirm who flies which circuit, brief the first go-around before the first circuit, and go flying.

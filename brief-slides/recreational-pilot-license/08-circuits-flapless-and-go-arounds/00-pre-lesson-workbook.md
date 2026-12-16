@@ -27,9 +27,9 @@ All links were checked when this workbook was written (YouTube links via the oEm
 The AFH is the 2021 edition (FAA-H-8083-3C), chapter 9. The VFRG links are to version 8.3, where the PDF page is the printed page plus 12. If CASA publishes a new version, the page numbers will change.
 
 Where the reading and the theory deck put things differently:
-- The AFH's stabilised approach (p. 9-6) is glide path, heading, airspeed, configuration and descent rate, by 500 ft above the aerodrome. The deck's gates are the same five, with "alignment" for heading, plus the VFRG's runway clear (p. 249).
-- The AFH calls the go-around's principles Power, Attitude, Configuration, with a rough trim as part of the attitude. This lesson says Power, Attitude & Flap, Trim: the same order.
-- The VFRG (p. 249) has the go-around manoeuvre to keep other traffic in sight, which may mean moving to one side of the runway. The deck says to climb on the extended centreline; see the note on its "Flying the go-around safely" slide.
+- The AFH's stabilised approach (p. 9-6) has seven criteria: glide path, heading, airspeed, configuration, descent rate, power setting, and briefings and checklists, by 500 ft above the aerodrome. The deck's gates are the first five, with "alignment" for heading, plus the VFRG's runway clear (p. 249). Why the other two are left out is in the note on its "The go-around is the default" slide.
+- The AFH calls the go-around's principles Power, Attitude, Configuration, and sets the climb attitude and a rough trim before the flap comes up (p. 9-11). This lesson says Power, Attitude & Flap, Trim, with the trim last. Topic 3 tells the student that their POH's order is the one to fly.
+- Which way to go around: at a non-controlled aerodrome, the VFRG (p. 249) has the go-around manoeuvre to keep other traffic in sight, which may mean moving to one side of the runway. At a controlled aerodrome, it is initially on the runway track (p. 280). The deck says both; see the note on its "Flying the go-around safely" slide.
 
 Topic 3's question 5 needs the POH of the aeroplane the student will fly. Check their answers against it.
 
@@ -73,14 +73,14 @@ Any approach may end in a go-around. It's a normal manoeuvre, not a sign that yo
 - [Every landing is a failed go-around! - The GoFly Fix](https://www.youtube.com/watch?v=RHLTNa-RyPY) — GoFly Online (Australian), under 3 minutes.
 
 **Read:**
-- FAA [Airplane Flying Handbook, Chapter 9](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf) — page 9-6, from "If the approach is too high or too low" to the end of the five criteria; then pages 9-10 and 9-11, *Go-Arounds (Rejected Landings)*, up to "three cardinal principles".
+- FAA [Airplane Flying Handbook, Chapter 9](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf) — page 9-6, from "If the approach is too high or too low" to the end of the seven criteria; then pages 9-10 and 9-11, *Go-Arounds (Rejected Landings)*, up to "three cardinal principles".
 - CASA [Visual Flight Rules Guide](https://www.casa.gov.au/sites/default/files/2022-02/visual-flight-rules-guide.pdf#page=261) — page 249, *The final leg* and *Go around*.
 
 **Answer:**
 
 1. Name four situations the AFH gives as reasons to discontinue an approach: ________________________________
 
-2. The AFH lists five things that make an approach **stabilised**. Name them: ________________________________
+2. The AFH lists seven criteria for a **stabilised** approach. Name them: ________________________________
 
 3. By what height should a visual approach be stabilised? What should you do if it becomes unstable lower down, below 300 ft? ________________________________
 
@@ -96,13 +96,13 @@ Any approach may end in a go-around. It's a normal manoeuvre, not a sign that yo
 
 # 3. The go-around actions, in order
 
-When you decide to go around you're low, slow, set up to land and trimmed for the approach. The actions are always the same, in the same order, so learn them now and say them aloud until they come without thinking. A go-around from the approach is a **missed approach**; from a bounce or a poor landing, a **missed** or **baulked landing**. Your POH may call it a *balked landing*.
+When you decide to go around you're low, slow, set up to land and trimmed for the approach. Learn the actions now, and say them aloud until they come without thinking. A go-around from the approach is a **missed approach**; from a bounce or a poor landing, a **missed** or **baulked landing**. Your POH may call it a *balked landing*.
 
 1. **Power** — full power, smoothly; carburettor heat cold, if fitted; rudder to keep in balance.
 2. **Attitude & flap** — stop the descent and hold about level until the aeroplane reaches its climb speed with flap down; then raise the flap in stages to the go-around setting, raising the nose to the climb attitude.
 3. **Trim** — trim off the control pressure: expect a big change as the flap comes up.
 
-Then climb away, and raise the rest of the flap once you're at a safe height and speed.
+Then climb away, and raise the rest of the flap once you're at a safe height and speed. The AFH sets the climb attitude and rough-trims before the flap comes up, and your POH's order is the one to fly.
 
 **Watch:**
 - [Go-Arounds 🛫](https://www.youtube.com/watch?v=D8QD8Q1mGeM) — Gold Seal Flight Training (US), under 1 minute.
