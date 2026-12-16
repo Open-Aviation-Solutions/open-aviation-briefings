@@ -26,6 +26,8 @@ All links were checked when this workbook was written (YouTube links via the oEm
 
 Bank angles: this lesson uses about 15–25° for a medium level turn, as the theory deck and the briefing notes do. The FAA handbook in topic 3 draws its lines differently (medium is 20–45° there), and the CASA Flight Instructor Manual calls about 30° a medium turn, so expect the question.
 
+Overbanking and underbanking: the FAA reading in topic 3 (page 3-12) says only shallow turns (about 20° or less) roll level by themselves, and that in a medium turn (20–45°) the aeroplane holds its bank with the ailerons neutral. The theory deck teaches that the underbank tendency dominates below about 30° and that you hold slight aileron into a medium turn, so a student who has done the reading may question it.
+
 -->
 
 ---
@@ -89,14 +91,14 @@ A good turn is a **balanced** (or *coordinated*) one: the aeroplane's nose and t
 
 # 3. Entering, holding and leaving a turn
 
-Every turn you fly follows the same pattern: look, roll in, hold it, roll out. Once the steps are second nature, you can keep your eyes outside, where they belong.
+Every turn starts the same way. **Lookout**: clear the area in the direction of the turn, then a full scan from the opposite side. Then roll in: **Bank** (aileron), **Balance** (rudder, ball centred), **Back-pressure** (elevator, to hold height).
 
 **Watch (pick one):**
-- [Learn To Fly #5: Turning](https://www.youtube.com/watch?v=J68YkSko5Lw) and [Learn To Fly #6: Climbing & Descending Turn](https://www.youtube.com/watch?v=xpPxaHjQnCw) — Learn To Fly Melbourne (Australian), recorded on real RPL lessons, about 18 and 13 minutes.
-- [EX 9a: Turning Flight](https://www.youtube.com/watch?v=rInkg1hMtA8) and [EX 9b: Climbing and Descending Turns](https://www.youtube.com/watch?v=lNfuRwjl574) — You Have Control (UK), about 5 and 4 minutes.
+- [#5: Turning](https://www.youtube.com/watch?v=J68YkSko5Lw) and [#6: Climbing & Descending Turn](https://www.youtube.com/watch?v=xpPxaHjQnCw) — Learn To Fly Melbourne (Australian, filmed on real lessons), about 18 and 13 minutes.
+- [EX 9a: Turning Flight](https://www.youtube.com/watch?v=rInkg1hMtA8) and [EX 9b: Climbing and Descending Turns](https://www.youtube.com/watch?v=lNfuRwjl574) — You Have Control (UK), 5 and 4 minutes.
 
 **Read:**
-- FAA [Airplane Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf) — *Level Turns* (pages 3-11 to 3-15), then *Climbing Turns* (page 3-20) and *Gliding Turns* (pages 3-23 and 3-24).
+- FAA [Airplane Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf) — *Level Turns* (pages 3-11 to 3-16), then *Climbing Turns* (page 3-20) and *Gliding Turns* (pages 3-23 and 3-24).
 
 **Answer:**
 

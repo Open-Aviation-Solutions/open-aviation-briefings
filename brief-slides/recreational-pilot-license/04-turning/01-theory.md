@@ -113,7 +113,7 @@ Return to these at the recap. Ask the student to answer each from memory before 
 
 This is the revision element for the workbook. Confirm it was actually completed and clear up anything that didn't land before moving on. Keep it brisk, drawing answers out of the student rather than reading the workbook back to them.
 
-Answers to listen for: the horizontal component of lift (the rudder doesn't turn the aeroplane, it keeps it balanced). The ball is centred; "step on the ball" (press the rudder pedal on the side the ball has moved to). Lookout, then Bank, Balance, Back-pressure; hold it with ALAP; start rolling out about half the bank angle before the heading (the FAA handbook's rule of thumb, from the workbook's reading).
+Answers to listen for: the horizontal component of lift (the rudder doesn't turn the aeroplane, it keeps it balanced). The ball is centred; "step on the ball" (press the rudder pedal on the side the ball has moved to). Lookout, then Bank, Balance, Back-pressure; hold it with ALAP; start rolling out about half the bank angle before the heading (the FAA handbook's rule of thumb, on page 3-16 of the workbook's topic 3 reading).
 
 On bank angles: the workbook says this lesson uses about 15–25° for a medium level turn, as this deck does, but its FAA reading calls 20–45° medium. Be ready to explain the difference.
 
@@ -216,11 +216,10 @@ Why do we need to coordinate our use of ailerons and rudder when turning?
 
 - From your workbook: what is **adverse yaw**, and which way does it yaw the nose when you roll?
 - What does the **balance ball** show in a slipping turn, and in a skidding turn?
-- In today's flight we'll **demonstrate adverse yaw**: roll with aileron alone and watch the nose.
 
 <!--
 
-Workbook topic 2 covered the balance ball, slipping and skidding turns, and adverse yaw (the raised wing makes more lift and so more induced drag, which yaws the nose away from the turn). The aeroplane we fly is designed to reduce adverse yaw, so it's not so noticeable: that's why we demonstrate it in flight. Boldmethod's article (in the workbook) has more on how designs reduce it.
+Workbook topic 2 covered the balance ball, slipping and skidding turns, and adverse yaw (the raised wing makes more lift and so more induced drag, which yaws the nose away from the turn). The aeroplane we fly is designed to reduce adverse yaw, so it's not so noticeable. Boldmethod's article (in the workbook) has more on how designs reduce it.
 
 -->
 
@@ -244,7 +243,7 @@ Workbook topic 3 has the entry, the work cycle and the roll-out, and the climbin
 
 Lookout: worth thinking about **why** we clear the area in the direction of the turn before rolling — consider high-winged aeroplanes (workbook topic 3, question 8). Good chance to **revise the stability** of low and high winged aeroplanes around the longitudinal axis.
 
-Roll-out: the workbook's reading gives the FAA handbook's rule of thumb, leading by about half the bank angle (10° early at 20° of bank). Does anyone in GA ever calculate this in reality? It seems to be more feel from errors.
+Roll-out: the workbook's topic 3 reading (FAA handbook, page 3-16) gives the rule of thumb, leading by about half the bank angle (10° early at 20° of bank). Does anyone in GA ever calculate this in reality? It seems to be more feel from errors.
 
 Climbing turn: bank reduces the vertical component of lift, which is already under pressure in the climb. Shallow turns in the climb (10–15°) preserve climb performance. Let the nose drop slightly to keep the climbing speed.
 
@@ -280,6 +279,8 @@ In a sustained bank, the aeroplane **doesn't necessarily stay at the desired ang
 TODO: insert a diagram showing the outer wing at a larger radius with higher airspeed.
 
 Below 30°, the dihedral effect (and wing design) tries to roll the aeroplane level. The student needs to actively hold the bank — it won't hold itself in a medium turn.
+
+The workbook's reading says otherwise, so expect the question: the FAA Airplane Flying Handbook (chapter 3, page 3-12) says only shallow turns, about 20° of bank or less, roll level by themselves and need aileron held into the turn, and that in a medium turn (20–45°) the aeroplane holds its bank with the ailerons neutral. This slide puts the line at about 30° and has the student hold aileron into a 15–25° medium turn.
 -->
 
 ---
