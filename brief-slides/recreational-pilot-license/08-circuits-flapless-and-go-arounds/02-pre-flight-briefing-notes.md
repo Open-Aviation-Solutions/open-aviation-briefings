@@ -30,7 +30,7 @@ Before the lesson, read the sections that follow, then come back here: note *you
 
 # Using these notes
 
-By this lesson the student flies the circuit, approach and landing. Keep this briefing to about **15 minutes** at the whiteboard, working interactively: **ask, draw, and listen** rather than present. Today's new material is built on one idea — *a landing is a decision* — so let the student reason their way to it.
+By this lesson the student flies the circuit, approach and landing, and has done the pre-lesson workbook (flap, when to go around, and the go-around actions) and the theory brief. Keep this briefing to about **15 minutes** at the whiteboard, working interactively: **ask, draw, and listen** rather than present. Today's new material is built on one idea — *a landing is a decision* — so let the student reason their way to it.
 
 **The components** (choose your own order on the planning page):
 
@@ -108,7 +108,7 @@ Likely ones to surface: **wake turbulence** behind other traffic on a go-around;
 
 This lesson's emphasis: **the go-around is the default**, and today the circuit is **busy** — every abandoned approach puts us back among other aircraft.
 
-**Draw** — the stable-approach gates as a checklist on the board: **glide path · alignment · speed · configuration · runway clear**. Any one missing → go around.
+**Draw** — the stable-approach gates as a checklist on the board: **glide path · alignment · speed · configuration · descent rate · runway clear**. Any one missing → go around.
 
 **Ask** — "When is the latest you can decide to go around?"
 
