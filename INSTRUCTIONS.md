@@ -115,8 +115,8 @@ Each lesson lives under `src/content/docs/<course>/<lesson-number>-<slug>/index.
 import SlideEmbed from '../../../../components/SlideEmbed.astro'
 
 <SlideEmbed
-  src="/brief-slides/recreational-pilot-license/01-effects-of-controls/01-theory-part-1.html"
-  title="Effects of Controls — Theory Part 1"
+  src="/brief-slides/recreational-pilot-license/01-effects-of-controls/01-theory.html"
+  title="Effects of Controls — Theory"
 />
 ```
 
