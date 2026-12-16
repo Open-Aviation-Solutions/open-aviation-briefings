@@ -37,9 +37,9 @@ TODO: update this with a youtube short of a STOL landing on the creek, to chat a
 
 <!--
 
-Open with the student's own experience. By now they have taxied onto plenty of runways. Get them imagining the variables before we name them.
+Open with the student's own experience. By now they have taxied onto plenty of runways. Have them recall and name the factors from their workbook (topic 1).
 
-Let the question sit. We want them to volunteer "hot day", "uphill", "soft surface", "tailwind" — the very factors we are about to formalise.
+Let the question sit. We want them to volunteer "hot day", "uphill", "soft surface", "tailwind" — the factors they met in their workbook (topic 1).
 
 -->
 
@@ -415,7 +415,7 @@ A6.2 (manage engine failure in the circuit area, simulated), standard 2. This ti
 See how many you can answer before the next slide:
 
 - **List four factors** that lengthen the take-off distance required
-- **Name the two distances** a take-off chart gives, and where the **50 ft screen** fits
+- **Name the two distances** a take-off chart gives, and where the **50 ft obstacle** fits
 - **Describe** how to find the crosswind component for a wind 40° off the runway at 20 kt
 - **Explain** why we climb at **best angle ($V_X$)**, not best rate, to clear an obstacle
 - **Identify** the first action if the engine fails during a best-angle climb
@@ -429,7 +429,7 @@ See how many you can answer before the next slide:
 
 | Topic | Key point |
 |-------|-----------|
-| Performance factors | Density altitude (height, heat, humidity), weight, a tailwind and a soft or uphill surface **lengthen** the take-off — and flatten the climb; a downhill slope lengthens the landing |
+| Performance factors | Density altitude (height, heat, humidity), weight, a tailwind and a soft or uphill surface **lengthen** the take-off; thin air and weight also flatten the climb; a downhill slope lengthens the landing |
 | Go or no-go | Charts give *run* and *distance to or from 50 ft* for stated conditions; correct for the day, add a safety factor (AC 91-02 recommends at least 1.15), and decide on the ground |
 | Wind components | Clock code: 30° → ½, 45° → ¾, 60°+ → full crosswind; a strong cross also cuts the headwind |
 | Short-field take-off | All runway, recommended flap, full power then release, lowest safe lift-off, $V_X$ to clear obstacle, then flap up |

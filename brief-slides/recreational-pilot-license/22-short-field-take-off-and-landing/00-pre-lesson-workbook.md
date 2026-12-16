@@ -64,7 +64,7 @@ The distance an aeroplane needs to take off or to stop isn't fixed. It changes w
 
 # 2. Reading the performance charts
 
-The **take-off distance** is the run from a standstill to lift-off, **plus** the climb to **50 ft** above the runway. The **landing distance** runs from **50 ft** above the runway to a stop; the **landing run** is the part on the ground. The POH's charts give these for stated conditions: a weight, a flap setting, a surface and a wind, with notes to correct for the day. They come from flight tests in a new aeroplane. For flying under Part 91, CASA doesn't require a **safety factor**, but it recommends one: at least **1.15** (15%) for an aeroplane of up to 2,000 kg. Your school may set its own. Some POHs give only the ground run.
+The **take-off distance** is the run from a standstill to lift-off, **plus** the climb to **50 ft** above the runway. The **landing distance** runs from **50 ft** above the runway to a stop; the **landing run** is the part on the ground. The POH's charts give these for stated conditions: a weight, a flap setting, a surface and a wind, with notes to correct for the day. They come from flight tests in a new aeroplane. For flying under Part 91, CASA doesn't require a **safety factor**, but it recommends one: at least **1.15** (15%) for an aeroplane with a maximum take-off weight (MTOW) of up to 2,000 kg. Your school may set its own. Some POHs give only the ground run.
 
 **Watch (pick one):**
 - [How to calculate Performance, Weight and Balance Part 1:  Aircraft Performance](https://www.youtube.com/watch?v=P_G08Afxygw) — GoFly Online (Australian), about 6 minutes.
