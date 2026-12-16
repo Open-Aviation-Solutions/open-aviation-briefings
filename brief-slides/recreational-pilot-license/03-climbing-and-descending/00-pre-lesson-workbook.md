@@ -24,7 +24,7 @@ All text in this workbook is licensed under [Creative Commons BY-SA 4.0](https:/
 
 All links were checked when this workbook was written (YouTube links via the oEmbed API; the FAA handbook chapters and the Boldmethod article by fetching them), but re-check them before printing for students, as they may have changed since. The videos' titles, lengths and descriptions were checked, but they haven't been watched in full.
 
-The FAA Airplane Flying Handbook doesn't use the PAT and APT names. It enters a climb by raising the nose "while simultaneously increasing engine power" (page 3-19), and levels off from a descent by "raising the nose and adding power" together (page 3-21). Topic 3 gives the sequences as this lesson teaches them (power first for both), and a note beside its reading tells the student so; the reading there is background for the *why*.
+The FAA Airplane Flying Handbook doesn't use the PAT and APT names. It enters a climb by raising the nose "while simultaneously increasing engine power" (page 3-19). Its descent level-off (page 3-24) puts power first, as this lesson does. Topic 3 gives the sequences as this lesson teaches them (power first for the climb entry too), and a note beside its reading tells the student about the climb entry; the reading there is background for the *why*.
 
 -->
 
@@ -106,7 +106,7 @@ Every climb and descent starts and ends with a short sequence of **power**, **at
 While climbing or descending, you repeat the **ALAP** work cycle: Attitude, Lookout, Attitude, Performance (a glance at the RPM, airspeed and altimeter).
 
 **Read:**
-- FAA [Airplane Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf) — *Establishing a Climb* and its level-off (pages 3-18 to 3-20), and entering a glide at the end of *Glides* (page 3-23). The handbook adds power and raises the nose together; this lesson uses PAT and APT.
+- FAA [Airplane Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf) — *Establishing a Climb* and its level-off (pages 3-18 to 3-20), and entering a glide at the end of *Glides* (page 3-23). For the climb entry the handbook adds power and raises the nose together; this lesson uses PAT.
 
 **Watch (optional):**
 - [NEW RPC Lesson 3: Climbing and Descending (pre flight briefing)](https://www.youtube.com/watch?v=BqYuNKIHKzk) — GoFly Online (Australian), 26 minutes. A complete briefing for this same lesson.
@@ -151,7 +151,7 @@ The POH's figures are for stated conditions, such as the standard atmosphere; it
 
 3. Why should you watch the **engine temperatures and pressures** during a long climb? ________________________________
 
-4. Apply it: a hot afternoon, a high aerodrome, two on board and full tanks. Will you climb as well as the POH's figure for a standard day (15 °C at sea level)? Where in the POH is today's figure, and what could you do? ________________________________
+4. Apply it: a hot afternoon at a high aerodrome. Will you climb as well as the POH's figure for a standard day at sea level, at maximum weight (15 °C)? And how would the same aeroplane climb with a lighter load? Where in the POH is today's figure, and what could you do? ________________________________
 
 <!-- TODO (instructor): the GoFly performance video is optional; delete it if the reading is enough. -->
 

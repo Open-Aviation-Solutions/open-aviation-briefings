@@ -102,7 +102,7 @@ Return to these at the recap. Ask the student to answer each from memory before 
 - Name the **three types of climb**, and your aeroplane's $V_X$ and $V_Y$
 - Name the **three types of descent**, and your aeroplane's best glide speed
 - What are the **entry** and **level-off** sequences for a climb, and for a descent?
-- Name **two things** that make the aeroplane climb less well than the POH's figures for a standard day
+- Name **two things** (such as temperature and altitude) that make the aeroplane climb less well than the POH's figures for a standard day at sea level, and what a lighter load does
 
 <!--
 Confirm the workbook was actually completed, and clear up anything that didn't land before moving on. If it wasn't done, take a few extra minutes here to cover the speeds (from the POH) and the PAT/APT sequences verbally rather than skip them — the in-flight exercise depends on both.
@@ -366,7 +366,7 @@ Start levelling off at about 10% of the rate of climb or descent: 50 ft before t
 
 ALAP: three of the four steps keep eyes outside. Only Performance requires a glance at the instruments: RPM, airspeed and altimeter.
 
-The FAA Airplane Flying Handbook (chapter 3) does both differently from this lesson, and a student who did the reading may ask. It enters a climb by raising the nose "while simultaneously increasing engine power" (page 3-19), and levels off from a descent by "raising the nose and adding power" together (page 3-21). This lesson keeps power first for both (PAT); the workbook tells the student so beside its reading. The climb level-off (APT) matches the handbook.
+The FAA Airplane Flying Handbook (chapter 3) enters a climb differently from this lesson, and a student who did the reading may ask. It raises the nose "while simultaneously increasing engine power" (page 3-19). This lesson keeps power first (PAT); the workbook tells the student so beside its reading. The handbook's descent level-off (page 3-24) agrees with the lesson: power is increased first, and the nose tends to rise as airspeed and power increase. The climb level-off (APT) matches the handbook too.
 -->
 
 ---
