@@ -30,7 +30,7 @@ Before the lesson, read the sections that follow, then come back here: note *you
 
 # Using these notes
 
-The long briefing (theory) is done and the student is keen to fly — keep this to about **15 minutes**, at the whiteboard, working interactively: **ask, draw, and listen** rather than present. We covered the performance formula and the PAT/APT sequences for climbs and descents in theory; today we practise them in the air.
+The pre-lesson workbook and the long briefing (theory) are done, and the student is keen to fly — keep this to about **15 minutes**, at the whiteboard, working interactively: **ask, draw, and listen** rather than present. The student learned the PAT/APT sequences in the workbook, and we applied the performance formula to climbs and descents in theory; today we practise them in the air.
 
 **The components** (choose your own order on the planning page):
 
