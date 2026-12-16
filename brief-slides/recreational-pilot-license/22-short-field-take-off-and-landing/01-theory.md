@@ -19,7 +19,9 @@ All text and presenter notes in this briefing are licensed under [Creative Commo
 
 By this lesson the student flies competent circuits, has been through circuit emergencies, and has flown their first solo and training-area solo. This lesson adds two related "maximum performance" skills — getting the aeroplane off the ground (and over an obstacle) in the shortest distance, and getting it stopped in the shortest distance.
 
-The theory builds from the numbers up: first *what* makes a take-off or landing run long or short, then *how we calculate* the distance required and the wind components, then the *technique* for each, and finally a revision of the engine-failure emergencies that are most relevant when operating from a marginal strip.
+It pairs with a pre-lesson workbook the student completes beforehand (self-study videos and reading with fill-in questions) covering what changes the take-off and landing distance (density altitude, weight, wind, surface and slope), reading the performance charts with a worked example and a safety factor, the headwind, tailwind and crosswind components, and best-angle and best-rate climb. Confirm it's done at the start: this deck builds on it rather than re-teaching it. If it wasn't done, allow extra time (see the note on the workbook slide).
+
+The live session then applies the numbers to the go/no-go decision, covers obstacle clearance and the climb, the *technique* for each of the take-off and landing, and finally a revision of the engine-failure emergencies that are most relevant when operating from a marginal strip.
 
 Note the CASA caveat we will return to: "short field" is really a misnomer. The performance charts tell you whether a runway is suitable at all — the technique is what you apply when a runway is only *just* suitable.
 
@@ -35,9 +37,9 @@ TODO: update this with a youtube short of a STOL landing on the creek, to chat a
 
 <!--
 
-Open with the student's own experience. By now they have taxied onto plenty of runways. Get them imagining the variables before we name them.
+Open with the student's own experience. By now they have taxied onto plenty of runways. Have them recall and name the factors from their workbook (topic 1).
 
-Let the question sit. We want them to volunteer "hot day", "uphill", "soft surface", "tailwind" — the very factors we are about to formalise.
+Let the question sit. We want them to volunteer "hot day", "uphill", "soft surface", "tailwind" — the factors they met in their workbook (topic 1).
 
 -->
 
@@ -83,9 +85,8 @@ This framing matters: a beautifully flown short-field take-off does not rescue a
 # Theory Lesson Overview
 
 <briefing-overview plane-position="0" controls-start>
-  <briefing-topic label="Learning&#10;Objectives" time="1"></briefing-topic>
-  <briefing-topic label="Performance&#10;Factors" time="6"></briefing-topic>
-  <briefing-topic label="Planning&#10;the Numbers" time="6"></briefing-topic>
+  <briefing-topic label="Objectives&#10;&amp; Workbook" time="5"></briefing-topic>
+  <briefing-topic label="Go or&#10;No-go" time="5"></briefing-topic>
   <briefing-topic label="Short-field&#10;Take-off" time="6"></briefing-topic>
   <briefing-topic label="Short-field&#10;Landing" time="5"></briefing-topic>
   <briefing-topic label="Engine-Failure&#10;Revision" time="3"></briefing-topic>
@@ -94,7 +95,7 @@ This framing matters: a beautifully flown short-field take-off does not rescue a
 
 <!--
 
-Roughly 30 minutes of long briefing. The middle two waypoints (Performance Factors, Planning the Numbers) are the underpinning knowledge CASA assesses; the take-off and landing waypoints are the technique; engine-failure revision ties back to circuit emergencies.
+About 27 minutes, within the 0.5 hr long briefing. The performance factors, the chart reading, the wind components and best angle and best rate are in the workbook, so the live time goes on applying the numbers to the go/no-go decision, then the technique; engine-failure revision ties back to circuit emergencies.
 
 -->
 
@@ -104,9 +105,8 @@ Roughly 30 minutes of long briefing. The middle two waypoints (Performance Facto
 
 By the end of this session, our aim is to be able to:
 
-- **List the factors** that affect take-off and landing distance, and say which way each one pushes
-- **Calculate** the take-off and landing distance required from the aircraft's performance charts
-- **Calculate** the headwind and crosswind components for a given wind and runway
+- **Decide**, from the distances and wind components you worked out in your workbook, whether a runway is long enough, with a safety margin
+- **Explain** how climb performance and obstacles limit the take-off and the go-around
 - **Describe the short-field take-off technique**, including the best-angle climb for obstacle clearance
 - **Describe the short-field landing technique** — touching down at the minimum safe speed at a chosen point
 - **Revise the engine-failure actions** for a failure after take-off and in the circuit
@@ -115,71 +115,54 @@ By the end of this session, our aim is to be able to:
 
 ---
 
-# Waypoint 1 — Performance Factors
+# First — your workbook
+
+- Name **three things** that lengthen the take-off distance, and one that lengthens the landing but not the take-off.
+- What's the difference between the take-off **run** and the take-off **distance**?
+- Your chart answer: the take-off distance with the **safety factor**, in metres. Was the 650 m runway long enough?
+- Runway 18, wind **210° at 20 kt**: how much headwind, and how much crosswind?
+- **$V_X$ or $V_Y$** for the trees at the end of the strip, and why?
+- Any questions about the workbook?
+
+<!--
+
+This is the revision element for the workbook. Confirm it was actually completed and clear up anything that didn't land before moving on. Keep it brisk, drawing answers out of the student rather than reading the workbook back to them.
+
+Answers to listen for: density altitude (elevation, heat, humidity), weight, a tailwind, a soft, grassy or uphill surface all lengthen the take-off (PHAK pp. 11-12 to 11-17, VFRG pp. 87–92); a downhill slope lengthens the landing but shortens the take-off (PHAK p. 11-13). The take-off run ends at lift-off; the take-off distance goes on to 50 ft (VFRG p. 93). The chart example (PHAK Figure 11-24: 2,400 lb, 2,000 ft, 30 °C): 1,200 ft and 2,220 ft, less 10% for the 9 kt headwind, 1,080 ft and 1,998 ft; × 1.15, about 2,298 ft or 700 m, so 650 m is long enough only without the safety factor. Wind: 30° off, so about 17 kt of headwind (cos 30° ≈ 0.87) and 10 kt of crosswind from the right. $V_X$: most height per distance over the ground.
+
+The 1.15 factor is AC 91-02's recommended minimum for an aeroplane up to 2,000 kg maximum take-off weight. For flying under Part 91 it's recommended, not required (AC 91-02 pp. 7 and 16): give your school's figure if it sets one.
+
+If the workbook wasn't done, take a few extra minutes here to cover it verbally rather than skip it — the slides ahead assume it.
+
+-->
+
+---
+
+# Waypoint 1 — Go or No-go
 
 <briefing-overview plane-position="0" controls></briefing-overview>
 
-<!-- Click Direct-To to advance to Performance Factors. -->
+<!-- Click Direct-To to advance to Go or No-go. -->
 
 ---
 
-# What determines the distance required?
+# Your numbers — go or no-go?
 
-The runway distance you need is set by **how much energy** the aeroplane must gain (to fly) or lose (to stop), and **how quickly** it can do that. Several factors change both.
+From your workbook: the chart gives a distance for **its** conditions; you correct it for the day, then add a safety margin.
 
-They group into four families:
+- Compare the **take-off distance** (to 50 ft) and the **landing distance** (from 50 ft) with the runway available, not just the ground run
+- If the POH gives only the **ground run**, the real distance to and from 50 ft is longer
+- What's left over is your margin — for a long float, a slow acceleration, a wind that drops or swings
 
-- **Density altitude** — high elevation, high temperature, high humidity all thin the air
-- **Weight** — a heavier aeroplane needs more runway, to fly and to stop
-- **Wind** — a headwind shortens the run; a tailwind lengthens it
-- **Runway** — surface (soft ground, long wet grass) and slope (up or down)
-
-<!--
-
-PHAK Ch 11 (Aircraft Performance) is the reference. The four families are a memory hook, not a checklist to drill through — the next slides take the high-impact factors one at a time. The single most important grouping for students to internalise is the density-altitude trio: altitude, temperature, humidity.
-
--->
-
----
-
-# Density altitude — the big one
-
-Lift and engine power both depend on **air density**. Thinner air means:
-
-- The wing produces less lift at a given speed → **higher true speed needed to fly** → longer ground run
-- The engine and propeller produce less thrust → **slower acceleration**
-
-Three things thin the air — they stack up:
-
-- **High elevation** — less air to begin with
-- **High temperature** — hot air is less dense
-- **High humidity** — water vapour is lighter than dry air
-
-> A cool morning at sea level and a hot afternoon on a high strip can be *different aeroplanes*.
+> The decision to go is made on the ground, with numbers — before you ever line up.
 
 <!--
 
-PHAK Ch 11: density altitude. This is the factor most often underestimated in fatal "failed to climb / overran" accidents. Emphasise that it hits take-off twice — longer run AND poorer climb to clear the obstacle.
+This is where the workbook's chart reading becomes judgement. Use the student's own worked example, then ask what they'd do with it: what if the margin is small? What could change it (a lighter load, a cooler time of day, another runway, another aerodrome)?
 
-A concrete number for the student's aircraft type belongs in the chart-reading part of the brief; here we keep it conceptual.
+The rule behind it: you may take off or land only where you can do so safely considering all the circumstances, including the weather (CASR 91.410, VFRG pp. 84–85), and the performance must be worked out from the aircraft's flight manual or other approved data (VFRG p. 86). Some POHs, for certain light sport, experimental and certified aircraft, quote only the ground roll, which is significantly shorter than the distance to or from 50 ft (VFRG p. 93).
 
--->
-
----
-
-# Weight, wind and surface
-
-| Factor | Heavier / worse → distance |
-|--------|----------------------------|
-| **Weight** | More weight → higher stall and lift-off speed, slower acceleration, longer run; landing run also longer (more energy to dissipate) |
-| **Headwind** | Reduces ground speed at lift-off / touchdown → **shorter** run |
-| **Tailwind** | Increases ground speed → **longer** run — a small tailwind hurts a lot |
-| **Surface** | Long grass, soft ground, mud, snow → more rolling resistance on take-off (longer); but **less braking** on landing (also longer) |
-| **Slope** | Uphill lengthens the take-off run; downhill lengthens the landing run |
-
-<!--
-
-AFH Ch 6 / Ch 9 and PHAK Ch 11. The trap to highlight: surface and slope can pull in *opposite* directions for take-off vs landing. A soft uphill strip is bad for take-off; the same strip downhill is bad for landing. Wind usually dominates — which is why we ideally take off and land into wind even if it means accepting an up-slope.
+The pre-flight brief works today's real numbers with the student's own charts.
 
 -->
 
@@ -189,7 +172,7 @@ AFH Ch 6 / Ch 9 and PHAK Ch 11. The trap to highlight: surface and slope can pul
 
 Getting *off* the ground is only half the take-off. We must then **out-climb the obstacle** at the end of the strip.
 
-- The same thin air / high weight that lengthens the ground run also **flattens the climb**
+- From your workbook: the same thin air and high weight that lengthen the ground run also **flatten the climb**
 - Obstacle clearance is about the **angle** of climb (height gained per distance over the ground), not the rate
 - If we have to abandon the approach, the **missed-approach (go-around) climb** is subject to exactly the same limits
 
@@ -197,107 +180,7 @@ Getting *off* the ground is only half the take-off. We must then **out-climb the
 
 <!--
 
-FIM Ch 11: a maximum-angle climb is held until the actual or assumed obstacle is cleared. The link to the next waypoint's VX slide: best ANGLE of climb is the obstacle-clearance speed. Plant that now.
-
--->
-
----
-
-# Waypoint 2 — Planning the Numbers
-
-<briefing-overview plane-position="1" controls></briefing-overview>
-
-<!-- Click Direct-To to advance to Planning the Numbers. -->
-
----
-
-# Run vs distance — what the charts actually give you
-
-Two numbers, and the difference matters:
-
-- **Take-off / landing *run*** — wheels rolling on the ground (start roll → lift-off, or touchdown → stop)
-- **Take-off / landing *distance*** — the run **plus** the air distance over a **50 ft screen** at the obstacle
-
-![right large Profile diagram contrasting take-off run with the longer take-off distance over a 50 ft screen, and landing distance over a 50 ft screen with the shorter landing run after touchdown.](/brief-assets/recreational-pilot-license/22-short-field-take-off-and-landing/run-vs-distance-profile.png)
-
-> Obstacle clearance is measured to a **50 ft screen height**. Always check the *distance*, not just the *run*, when there are obstacles.
-
-<!--
-
-PHAK Ch 11: take-off and landing distance definitions. Students frequently quote the ground roll and forget the screen-height distance, which is the number that actually clears the trees.
-
-TODO image — generate and save as run-vs-distance-profile.png in this lesson's brief-assets dir.
-IMAGE PROMPT (for an image generator):
-A clean, flat-style instructional aviation diagram in a side-on (profile) view on a light background, restrained blue-and-grey palette, minimal text, no photorealism. Show a horizontal runway as a grey strip along the bottom. TOP HALF: a small light-aircraft silhouette starting at the left edge; a blue dashed line along the ground from the start point to a lift-off point labelled "TAKE-OFF RUN (wheels leave ground)"; then a curved climbing path continuing up to a dashed vertical bar marked "50 ft screen" with a small tree at its base; a longer bracket spanning from the start to directly below the 50 ft screen labelled "TAKE-OFF DISTANCE (to 50 ft)". BOTTOM HALF (mirror concept): an aircraft descending from the upper left over a "50 ft screen" bar with a small tree, touching down, then a shorter blue dashed ground line to a stop; a bracket from below the 50 ft screen to the stop point labelled "LANDING DISTANCE (from 50 ft)", and a shorter inner bracket from touchdown to stop labelled "LANDING RUN (ground roll)". Landscape orientation, generous margins so it reads at slide size.
-
--->
-
----
-
-# Reading the take-off / landing chart
-
-The aircraft flight manual chart steps you through the corrections in order. Typically:
-
-1. Start with **pressure altitude** and **temperature** (gives density-altitude effect)
-2. Correct for **weight**
-3. Correct for **wind** component (head or tail)
-4. Correct for **runway surface / slope** (often a flat percentage factor)
-5. Apply the **safety factor** required by your operation
-
-> The chart gives a *book* figure for a *new aeroplane flown by a test pilot*. Add your operational safety margin — never plan to use 100% of the available runway.
-
-<!--
-
-This is a "read the manual for your type" slide — the exact chart and the order of corrections vary. Keep it generic: the student must be able to work their own aircraft's chart. C2.1 f. requires calculating take-off and landing performance to standard 2.
-
-Reader instruction, not a TODO: have the student bring their aircraft's POH/AFM performance section to the brief and work a real example.
-
--->
-
----
-
-# Wind components — head, tail and cross
-
-Wind is rarely straight down the runway. We split it into:
-
-- the **headwind / tailwind component** — along the runway (helps or hurts distance)
-- the **crosswind component** — across the runway (limits, and drives the crosswind technique)
-
-![right large Diagram showing a runway with a wind arrow at an angle, resolved into a headwind component along the runway and a crosswind component across it, with the angle between wind and runway marked.](/brief-assets/recreational-pilot-license/22-short-field-take-off-and-landing/wind-component-diagram.png)
-
-A quick mental rule (the **"clock" rule**) for the crosswind component:
-
-- **30°** off ≈ **½** the wind speed
-- **45°** off ≈ **¾** (≈ 0.7) of the wind speed
-- **60°** or more ≈ treat as the **full** wind speed
-
-<!--
-
-PHAK Ch 11 has the crosswind component chart; the clock rule is the in-the-cockpit approximation. Tie back: a strong crosswind has a *smaller* headwind component, so it lengthens your distance compared with the same wind straight down the strip — a double reason to respect it on a short field.
-
-TODO image — generate and save as wind-component-diagram.png in this lesson's brief-assets dir.
-IMAGE PROMPT (for an image generator):
-A clean, flat-style instructional aviation diagram, top-down (plan) view, light background, restrained blue-and-grey palette, minimal text, no photorealism. Show a grey runway strip running left-to-right with centreline dashes and a runway-number block at the left threshold. From the upper right, a bold blue arrow labelled "WIND" points down toward the runway at roughly 40 degrees to the runway centreline. Resolve this wind arrow into two thinner component arrows drawn as a right-angle vector triangle: one horizontal arrow along the runway pointing toward the threshold labelled "HEADWIND COMPONENT", and one vertical arrow across the runway labelled "CROSSWIND COMPONENT". Mark the angle between the WIND arrow and the runway centreline with a small arc labelled with the Greek letter theta. Keep labels short and in a simple sans-serif. Landscape orientation, generous margins so it reads at slide size.
-
--->
-
----
-
-# A worked wind example
-
-Wind **210°/20 kt**, runway **18** (heading 180°):
-
-- Angle off the nose: **210 − 180 = 30°**
-- **Crosswind** component (30° → ½): 20 × 0.5 = **10 kt**
-- **Headwind** component (cos 30° ≈ 0.87): 20 × 0.87 ≈ **17 kt**
-
-> Now check: is **10 kt of crosswind** within your and the aircraft's limit? And does **17 kt of headwind** still leave a sensible margin if it drops or swings?
-
-<!--
-
-Work this on the whiteboard with the student rather than just showing it. Then ask the reverse question: if the crosswind limit is 15 kt, how far off the nose can a 20 kt wind be before we're at the limit? Reinforces the clock rule both directions.
-
-The numbers here are illustrative — encourage the student to redo it with today's actual forecast wind in the pre-flight brief.
+FIM Ch 11: a maximum-angle climb is held until the actual or assumed obstacle is cleared. The student has met the climb performance factors in workbook topic 4 (PHAK pp. 11-6 to 11-8: more weight and higher altitude reduce both the best angle and the best rate of climb). Best ANGLE of climb is the obstacle-clearance speed; the take-off waypoint comes back to it.
 
 -->
 
@@ -322,9 +205,9 @@ C2.1 b. and f. — operational documents and the W&B / performance / fuel calcul
 
 ---
 
-# Waypoint 3 — Short-field Take-off
+# Waypoint 2 — Short-field Take-off
 
-<briefing-overview plane-position="2" controls></briefing-overview>
+<briefing-overview plane-position="1" controls></briefing-overview>
 
 <!-- Click Direct-To to advance to Short-field Take-off. -->
 
@@ -373,7 +256,7 @@ FIM Ch 11: the gravel caveat is a real exam point. Sequence note: flaps come up 
 
 # Best-angle vs best-rate climb
 
-Obstacle clearance is about **angle**, not rate — the most height gained per metre **over the ground**.
+From your workbook (and Lesson 3): obstacle clearance is about **angle**, not rate — the most height gained per metre **over the ground**.
 
 <climb-performance></climb-performance>
 
@@ -382,9 +265,9 @@ Obstacle clearance is about **angle**, not rate — the most height gained per m
 
 <!--
 
-PHAK Ch 11 / AFH Ch 6. Use the component to show that VX is the slower of the two speeds and gives the steeper path. Emphasise: VX is held only as long as needed to clear the obstacle, because it is a high-drag, low-speed, poor-visibility-over-the-nose condition. The CASA standard for best-angle climb this lesson is level 2.
+PHAK Ch 11 / AFH Ch 6. A quick recall of workbook topic 4 — have the student call the answers. Use the component to show that VX is the slower of the two speeds and gives the steeper path. Emphasise: VX is held only as long as needed to clear the obstacle, because it is a high-drag, low-speed, poor-visibility-over-the-nose condition. The CASA standard for best-angle climb this lesson is level 2.
 
-Reader instruction: confirm your aircraft type's published VX and VY before the flight.
+Reader instruction: confirm your aircraft type's published VX and VY (the student looked them up in the POH for the workbook, with the weight and flap setting they're given for) before the flight.
 
 -->
 
@@ -408,9 +291,9 @@ FIM Ch 11: engine failure during the max-angle climb requires "a very positive f
 
 ---
 
-# Waypoint 4 — Short-field Landing
+# Waypoint 3 — Short-field Landing
 
-<briefing-overview plane-position="3" controls></briefing-overview>
+<briefing-overview plane-position="2" controls></briefing-overview>
 
 <!-- Click Direct-To to advance to Short-field Landing. -->
 
@@ -467,15 +350,15 @@ The go-around: **full power · check the climb speed · flap up in stages · re-
 
 <!--
 
-FIM Ch 12 miss-landing / go-around: full take-off power, climb speed in the landing configuration first, raise flap in stages, expect large trim changes. This reinforces the go-around already taught in lesson 08 — here the trigger threshold is lower because the margins are smaller. Subject to the same climb-performance limits as the take-off (waypoint 1).
+FIM Ch 12 miss-landing / go-around: full take-off power, climb speed in the landing configuration first, raise flap in stages, expect large trim changes. This reinforces the go-around already taught in lesson 08 — here the trigger threshold is lower because the margins are smaller. Subject to the same climb-performance limits as the take-off (the climb-performance slide in waypoint 1).
 
 -->
 
 ---
 
-# Waypoint 5 — Engine-Failure Revision
+# Waypoint 4 — Engine-Failure Revision
 
-<briefing-overview plane-position="4" controls></briefing-overview>
+<briefing-overview plane-position="3" controls></briefing-overview>
 
 <!-- Click Direct-To to advance to Engine-Failure Revision. -->
 
@@ -519,9 +402,9 @@ A6.2 (manage engine failure in the circuit area, simulated), standard 2. This ti
 
 ---
 
-# Waypoint 6 — Recap
+# Waypoint 5 — Recap
 
-<briefing-overview plane-position="5" controls></briefing-overview>
+<briefing-overview plane-position="4" controls></briefing-overview>
 
 <!-- Click Direct-To to advance to the recap. -->
 
@@ -532,7 +415,7 @@ A6.2 (manage engine failure in the circuit area, simulated), standard 2. This ti
 See how many you can answer before the next slide:
 
 - **List four factors** that lengthen the take-off distance required
-- **Name the two distances** a take-off chart gives, and where the **50 ft screen** fits
+- **Name the two distances** a take-off chart gives, and where the **50 ft obstacle** fits
 - **Describe** how to find the crosswind component for a wind 40° off the runway at 20 kt
 - **Explain** why we climb at **best angle ($V_X$)**, not best rate, to clear an obstacle
 - **Identify** the first action if the engine fails during a best-angle climb
@@ -546,9 +429,9 @@ See how many you can answer before the next slide:
 
 | Topic | Key point |
 |-------|-----------|
-| Performance factors | Density altitude (height, heat, humidity), weight, tailwind, soft/upslope surface all **lengthen** distance — and flatten the climb |
-| Planning the numbers | Charts give *run* and *distance to 50 ft*; correct for altitude, weight, wind, surface, then add your safety margin |
-| Wind components | Clock rule: 30° → ½, 45° → ¾, 60°+ → full crosswind; a strong cross also cuts the headwind |
+| Performance factors | Density altitude (height, heat, humidity), weight, a tailwind and a soft or uphill surface **lengthen** the take-off; thin air and weight also flatten the climb; a downhill slope lengthens the landing |
+| Go or no-go | Charts give *run* and *distance to or from 50 ft* for stated conditions; correct for the day, add a safety factor (AC 91-02 recommends at least 1.15), and decide on the ground |
+| Wind components | Clock code: 30° → ½, 45° → ¾, 60°+ → full crosswind; a strong cross also cuts the headwind |
 | Short-field take-off | All runway, recommended flap, full power then release, lowest safe lift-off, $V_X$ to clear obstacle, then flap up |
 | Short-field landing | Full flap, lowest safe speed at the boundary, precise aim point, minimal float, **max braking**; go around early if unstable |
 | Engine failure | Lower the nose **immediately** ($V_X$ is close to the stall); fly a controlled glide; aviate-navigate-communicate |
@@ -559,9 +442,8 @@ See how many you can answer before the next slide:
 
 Can you:
 
-- **List the factors** affecting take-off and landing distance, and which way each one pushes?
-- **Work your aircraft's chart** to a take-off and landing distance for today's conditions?
-- **Calculate** the head and crosswind components for a given wind?
+- **Decide** from your numbers, with a safety margin, whether a runway is long enough?
+- **Explain** how climb performance and obstacles limit the take-off and the go-around?
 - **Describe** the short-field take-off, including the best-angle climb and when to raise flap?
 - **Describe** the short-field landing, including the touchdown aim and the go-around decision?
 - **State** the engine-failure actions after take-off and in the circuit?
@@ -570,7 +452,7 @@ Can you:
 
 # Arrival
 
-<briefing-overview plane-position="6" controls></briefing-overview>
+<briefing-overview plane-position="5" controls></briefing-overview>
 
 ---
 
