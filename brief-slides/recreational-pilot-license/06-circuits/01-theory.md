@@ -161,14 +161,14 @@ If the workbook wasn't done, take a few extra minutes here to cover it verbally 
 
 - Complete the **pre-take-off checklist** before taxiing to the holding point of the runway.
 - At the holding point it's common to have some final holding point checks on a checklist for your aircraft, usually including checking pitot heat, strobe lights, transponder set to ALT, windsock check and importantly, **clearing the approach** with a visual scan + radio monitoring.
-- Depending on your aerodrome, you may require a clearance to enter the runway, otherwise broadcast that you're entering and lining up on a specific runway. The VFRG recommends this call, depending on traffic, and you must broadcast whenever it's reasonably necessary to avoid a collision (CASR 91.630).
+- Depending on your aerodrome, you may require a clearance to enter the runway, otherwise broadcast that you're entering and lining up on a specific runway. The VFRG recommends this call depending on traffic, but a Mandatory Broadcast Area requires it (MOS 21.09). Broadcast if needed to avoid a collision (CASR 91.630).
 - Line up on the **runway centreline**, aircraft straight.
 - Identify the **aiming point** and the runway markings.
 
 > Check the specific pre-take-off and holding point checklist items used in your aircraft type.
 
 <!--
-
+Mandatory Broadcast Areas are Ayers Rock, Ballina/Byron Gateway and Port Hedland. There, MOS 21.09 requires the call "Immediately before entering the runway for take-off: That you are entering the runway, with the runway identifier" (VFRG pp. 366–367).
 -->
 
 ---
