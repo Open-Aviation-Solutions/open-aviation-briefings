@@ -17,6 +17,8 @@ All text and presenter notes in this briefing are licensed under [Creative Commo
 
 <!--
 Building on lessons 1–3: the student has already been introduced to the four forces, axes of rotation, straight-and-level flight and climbing and descending. This lesson explains what changes when we bank the aeroplane and why coordinated control inputs matter. The spiral dive segment is safety-critical — treat it seriously but not alarmingly.
+
+It pairs with a pre-lesson workbook the student completes beforehand (self-study videos and articles with fill-in questions) covering the basic forces in a turn, a balanced turn (the balance ball, the rudder and adverse yaw), the entry, work cycle and roll-out for medium level, climbing and descending turns, and a short preview of the spiral dive. Confirm it's done at the start: this deck builds on it rather than re-teaching it, and spends its live time on maintaining altitude in a turn, the overbank and underbank tendencies, and the spiral dive. If the workbook wasn't done, allow extra time (see the note on the workbook slide).
 -->
 
 ---
@@ -67,16 +69,18 @@ Railroad tracks and car roads do actually do this to some degree, just nowhere n
 # Theory Overview
 
 <briefing-overview plane-position="0" controls-start>
-  <briefing-topic label="Learning&#10;Objectives" time="2"></briefing-topic>
+  <briefing-topic label="Objectives&#10;&amp; Workbook" time="4"></briefing-topic>
   <briefing-topic label="Forces&#10;in a Turn" time="8"></briefing-topic>
-  <briefing-topic label="Turning&#10;Manoeuvres" time="7"></briefing-topic>
+  <briefing-topic label="Turning&#10;Manoeuvres" time="4"></briefing-topic>
   <briefing-topic label="Overbank &amp;&#10;Underbank" time="5"></briefing-topic>
-  <briefing-topic label="Spiral Dive&#10;Introduction" time="4"></briefing-topic>
+  <briefing-topic label="Spiral Dive&#10;Introduction" time="5"></briefing-topic>
   <briefing-topic label="Recap" time="4"></briefing-topic>
 </briefing-overview>
 
 <!--
 Cover all six content sections. The spiral dive is an instructor-only demonstration in flight — so students need to understand recognition and recovery, not how to enter one.
+
+About 30 minutes, within the 0.8 hr long-briefing window. That leaves time for the opening discussion and for questions, or for covering workbook content that didn't land.
 -->
 
 ---
@@ -94,6 +98,27 @@ By the end of this lesson, our aim is to be able to:
 
 <!--
 Return to these at the recap. Ask the student to answer each from memory before revealing the answer.
+-->
+
+---
+
+# First — your workbook
+
+- When you bank, which **part of the lift** turns the aeroplane?
+- Where is the **balance ball** in a balanced turn, and which pedal centres it?
+- What's the sequence to **enter** a turn, and when do you start to **roll out**?
+- Any questions, or anything from the workbook you'd like to talk through first?
+
+<!--
+
+This is the revision element for the workbook. Confirm it was actually completed and clear up anything that didn't land before moving on. Keep it brisk, drawing answers out of the student rather than reading the workbook back to them.
+
+Answers to listen for: the horizontal component of lift (the rudder doesn't turn the aeroplane, it keeps it balanced). The ball is centred; "step on the ball" (press the rudder pedal on the side the ball has moved to). Lookout, then Bank, Balance, Back-pressure; hold it with ALAP; start rolling out about half the bank angle before the heading (the FAA handbook's rule of thumb, on page 3-16 of the workbook's topic 3 reading).
+
+On bank angles: the workbook says this lesson uses about 15–25° for a medium level turn, as this deck does, but its FAA reading calls 20–45° medium. Be ready to explain the difference.
+
+If the workbook wasn't done, take a few extra minutes here to cover it verbally rather than skip it — the slides ahead assume it.
+
 -->
 
 ---
@@ -142,7 +167,7 @@ Quick recap — the student should know this from previous lessons. Ask: "What a
 
 <four-forces banking class="right large" height="460px" v_ne="188" v_no="163" v_1="68" cruise-kts="110"></four-forces>
 
-When we roll into a bank, **the lift force tilts with the wings**:
+Hopefully you've already watched Flight Club's [How Planes Make Turns](https://www.youtube.com/watch?v=7tWOyOu-QG4) as part of your workbook. To summarise, when we roll into a bank, **the lift force tilts with the wings**:
 
 - The lift force is now split into two components:
   - **Vertical component** — still opposing weight
@@ -151,7 +176,7 @@ When we roll into a bank, **the lift force tilts with the wings**:
 - If we don't increase lift, we'll sink — we're not supporting all our weight
 
 <!--
-Draw this on the whiteboard. The horizontal component IS the turning force — this is what makes the aeroplane go around a curve rather than flying in a straight line.
+This is a recap of workbook topic 1: let the student explain it before the bullets. Draw this on the whiteboard. The horizontal component IS the turning force — this is what makes the aeroplane go around a curve rather than flying in a straight line.
 -->
 
 ---
@@ -185,108 +210,47 @@ The "load factor" concept: at 60° bank, you need to produce twice the lift. We 
 
 <youtube-video shorts video-id="95BMG1YYH3w" class="right"></youtube-video>
 
-# What is a "coordinated" turn?
+# A balanced turn — from your workbook
 
 Why do we need to coordinate our use of ailerons and rudder when turning?
 
-When we roll in one direction with the ailerons, the wing that gets lifted up also gets **dragged backwards by the extra drag induced with the lift**.
-
-- This is another **secondary effect of rolling** which we didn't focus on in the first lesson, called **adverse yaw**.
-- The plane that we're flying is **designed to counter the effect of adverse yaw**, so it's not so noticeable.
-- You can read more about adverse yaw and how plane designs avoid it in BoldMethod's [Adverse Yaw: How It Affects Your Plane](https://www.boldmethod.com/learn-to-fly/aerodynamics/adverse-yaw-affects-your-plane-during-a-roll-left-and-right/).
-
----
-
-# Medium Level Turn — Entry
-
-**Entry sequence:**
-
-- **Lookout** — clear the area in the direction of turn before full scan from opposite direction
-- **Bank** — apply **aileron** and coordinated **rudder** in the direction of the turn until 15–25°
-- **Balance** — check the balance ball to ensure you're not skidding or slipping
-- **Back-pressure** — apply gentle **back pressure** to maintain altitude
-- **Monitor ALAP:** **Attitude**, **Lookout**, **Attitude**, **Performance** (particularly airspeed and balance ball)
-
-> Note: due to the aeroplane's stability around the longitudinal axis, you may need to **keep holding slight aileron** to avoid the aeroplane flattening out the turn automatically. This is the **underbanking tendency** at lower bank angles.
+- From your workbook: what is **adverse yaw**, and which way does it yaw the nose when you roll?
+- What does the **balance ball** show in a slipping turn, and in a skidding turn?
 
 <!--
 
-Worth thinking about **why** we need to clear the area in the direction of the turn before a full scan - consider high-winged aeroplanes.
-
-Good chance to **revise the stability** of low and high winged aeroplanes around the longitudinal axis.
+Workbook topic 2 covered the balance ball, slipping and skidding turns, and adverse yaw (the raised wing makes more lift and so more induced drag, which yaws the nose away from the turn). The aeroplane we fly is designed to reduce adverse yaw, so it's not so noticeable. Boldmethod's article (in the workbook) has more on how designs reduce it.
 
 -->
 
 ---
 
-# Medium Level Turn — Exit
-
-**Exit (roll-out):**
-
-- **Anticipate the exit** — start rolling out before reaching the desired heading.
-- A good rule-of-thumb is **1/3 of your bank angle before the desired heading** (e.g. 30° bank → 10° before desired heading).
-- **Bank** — apply aileron and coordinated rudder to restore straight flight.
-- **Balance** — check the balance ball to ensure you're not skidding or slipping
-- **Back-pressure** — release back pressure as wings level
-
-<!--
-Demonstrate on the model plane. The ⅓ bank angle rule for anticipating roll-out is a practical rule of thumb — at 30° bank, start rolling out 10° before the target heading.
-
-Bloggs-off question: does anyone in GA ever calculate this in reality? It seems to be more feel from errors. In high-performance aircraft (jets) with large bank angles it may be very useful, but here?
--->
-
----
-
-# Climbing Turn
+# Turning manoeuvres — from your workbook
 
 <four-forces banking class="right large" height="460px" v_ne="188" v_no="163" v_1="68" cruise-kts="110"></four-forces>
 
-A **climbing turn** combines the climb entry (from lesson 3) with a turn:
+The workbook covered the steps. Quick check:
 
-- Establish the climb first and trim
-- **BBB** — enter a **gentle turn**. Let the nose drop slightly to maintain speed (less climb)
-- Keep bank angle **shallower** in the climb (10–15°): a steeper bank → **less vertical lift** → climb rate suffers
-- Maintain climb power and climbing speed throughout
-- On roll-out, **BBB** and recheck climb attitude and performance
+- **Medium level turn:** Lookout, then **Bank**, **Balance**, **Back-pressure**; hold it with **ALAP**; roll out early
+- **Climbing turn:** why is the bank kept **shallower**?
+- **Descending turns:** in a powered descent, how do you **change the rate of descent** at the same airspeed? Why keep **gliding** turns shallow?
 
-<!--
-The student should understand the why: bank reduces the vertical component of lift, which is already under pressure in the climb. Shallow turns in the climb preserve climb performance.
--->
-
----
-
-# Descending Turns — Powered
-
-<four-forces banking class="right large" height="460px" v_ne="188" v_no="163" v_1="68" cruise-kts="110"></four-forces>
-
-**Powered descending turn:**
-
-- First establish the powered descent (**Power** **Attitude** **Trim**)
-- Then enter a gentle coordinated turn with **BBB**, letting the nose drop a little to maintain airspeed.
-- Monitor altitude loss throughout the turn
-  - To reduce the rate of descent, **add a little power and raise the nose slightly** to maintain airspeed.
-  - To increase the rate of descent, **reduce the power a little and lower the nose slightly** to maintain airspeed.
+> Use the component to answer the "why" questions: bank the aeroplane and watch the vertical component of lift.
 
 <!--
-Power 45%, attitude 0 - gives 100kts and 500fpm
--->
 
----
+Workbook topic 3 has the entry, the work cycle and the roll-out, and the climbing and descending turns. Use this slide for the reasoning rather than the steps.
 
-# Descending Turns — Glide
+Lookout: worth thinking about **why** we clear the area in the direction of the turn before rolling — consider high-winged aeroplanes (workbook topic 3, question 8). Good chance to **revise the stability** of low and high winged aeroplanes around the longitudinal axis.
 
-<four-forces banking class="right large" height="460px" v_ne="188" v_no="163" v_1="68" cruise-kts="110"></four-forces>
+Roll-out: the workbook's topic 3 reading (FAA handbook, page 3-16) gives the rule of thumb, leading by about half the bank angle (10° early at 20° of bank). Does anyone in GA ever calculate this in reality? It seems to be more feel from errors.
 
-**Gliding descending turn:**
+Climbing turn: bank reduces the vertical component of lift, which is already under pressure in the climb. Shallow turns in the climb (10–15°) preserve climb performance. Let the nose drop slightly to keep the climbing speed.
 
-- Establish the glide (throttle closed, glide attitude, trim)
-- Enter a coordinated turn with **shallower bank** than level flight
-- The glide descent rate will increase in a steeper bank — manage altitude carefully
+Powered descending turn: add a little power and raise the nose slightly to reduce the rate of descent; reduce power and lower the nose slightly to increase it, holding the airspeed. Power 45%, attitude 0 - gives 100kts and 500fpm.
 
-In a future lesson on glide approaches, we'll learn other strategies to limit ourselves to very shallow turns during glides.
+**Question**: Why is it so critical to limit ourselves to shallower turns during gliding turns? (Workbook topic 3, question 7.) In a future lesson on glide approaches, we'll learn other strategies to limit ourselves to very shallow turns during glides.
 
-<!--
-**Question**: Why is it so critical to limit ourselves to shallower turns during gliding turns?
 -->
 
 ---
@@ -315,6 +279,8 @@ In a sustained bank, the aeroplane **doesn't necessarily stay at the desired ang
 TODO: insert a diagram showing the outer wing at a larger radius with higher airspeed.
 
 Below 30°, the dihedral effect (and wing design) tries to roll the aeroplane level. The student needs to actively hold the bank — it won't hold itself in a medium turn.
+
+The workbook's reading says otherwise, so expect the question: the FAA Airplane Flying Handbook (chapter 3, page 3-12) says only shallow turns, about 20° of bank or less, roll level by themselves and need aileron held into the turn, and that in a medium turn (20–45°) the aeroplane holds its bank with the ailerons neutral. This slide puts the line at about 30° and has the student hold aileron into a 15–25° medium turn.
 -->
 
 ---
@@ -335,7 +301,7 @@ Below 30°, the dihedral effect (and wing design) tries to roll the aeroplane le
 
 # What is a spiral dive?
 
-A **spiral dive** is a dangerous, rapidly developing manoeuvre — not a spin:
+You saw GoFly's spiral descent video in your workbook. A **spiral dive** is a dangerous, rapidly developing manoeuvre — not a spin:
 
 - The aeroplane enters a steep, **tight descending spiral** with increasing airspeed
 - Often develops from a steep uncoordinated turn, or from distraction (loss of control awareness)
@@ -343,7 +309,7 @@ A **spiral dive** is a dangerous, rapidly developing manoeuvre — not a spin:
 - Pulling back on the control column **will not recover** — it tightens the spiral and overstresses the airframe
 
 <!--
-The classic error: student feels nose low and high speed, instinctively pulls back → loads up the aeroplane and tightens the spiral. This needs to be said clearly before the demonstration.
+Ask for the workbook's preview answers first: what happened to the airspeed and the altimeter, and why pulling back while steeply banked might make things worse. The classic error: student feels nose low and high speed, instinctively pulls back → loads up the aeroplane and tightens the spiral. This needs to be said clearly before the demonstration.
 -->
 
 ---

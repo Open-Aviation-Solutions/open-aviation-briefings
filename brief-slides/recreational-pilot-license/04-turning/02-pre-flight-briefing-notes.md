@@ -30,7 +30,7 @@ Before the lesson, read the sections that follow, then come back here: note *you
 
 # Using these notes
 
-The long briefing (theory) is done and the student is keen to fly — keep this to about **15 minutes**, at the whiteboard, working interactively: **ask, draw, and listen** rather than present. The key learning points from theory (coordinated turns, spiral dive recovery) should be fresh; focus this brief on the exercise sequence and airmanship reminders.
+The pre-lesson workbook and the long briefing (theory) are done and the student is keen to fly — keep this to about **15 minutes**, at the whiteboard, working interactively: **ask, draw, and listen** rather than present. The key learning points from theory (coordinated turns, spiral dive recovery) should be fresh; focus this brief on the exercise sequence and airmanship reminders.
 
 **The components** (choose your own order on the planning page):
 
