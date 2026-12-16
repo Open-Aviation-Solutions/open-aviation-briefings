@@ -69,12 +69,12 @@ Write the aim on the board — these all hang off *deciding not to land*.
 
 1. **Consolidation circuit(s)** — normal approach and landing, student flying as much as ready
 2. **Flapless approach and landing** — draw the flatter path beside the normal one; higher speed, power on, longer float, longer roll
-3. **Go-around in the air** — abandon a stable approach before the flare, climb away on runway track (controlled) or keeping traffic in sight (non-controlled)
+3. **Go-around in the air** — abandon a stable approach before the flare, climb away on runway track and await ATC instructions (controlled) or keeping traffic in sight (non-controlled)
 4. **Baulked landing recovery** — go around from a deliberately high hold-off or a bounce
 
 **Ask** — "What are the go-around actions, in order?"
 
-**Expect** — *Full power → Attitude (arrest descent, climb) → Flap up progressively → Climb and re-trim*, on runway track at a controlled aerodrome unless ERSA or obstacles require otherwise, or manoeuvring to keep traffic in sight at a non-controlled one (VFRG pp. 280 and 249). If this doesn't come back cleanly, build it on the board now — it's the backbone of the flight.
+**Expect** — *Full power → Attitude (arrest descent, climb) → Flap up progressively → Climb and re-trim*, initially on runway track at a controlled aerodrome, remaining visual and awaiting ATC instructions, or manoeuvring to keep traffic in sight at a non-controlled one (VFRG pp. 280 and 249). If this doesn't come back cleanly, build it on the board now — it's the backbone of the flight.
 
 ---
 
@@ -132,7 +132,7 @@ Quick recap as you pack up the whiteboard:
 
 - A landing is a **decision** — if it isn't stable, go around
 - Flapless: **flatter, faster, power on** — longer float and landing roll
-- Go-around: **full power · attitude · flap up · climb** — runway track (controlled) or keep traffic in sight (non-controlled)
+- Go-around: **full power · attitude · flap up · climb** — runway track and await ATC (controlled) or keep traffic in sight (non-controlled)
 - Baulked landing: go around **without hesitation**, don't fly back into the ground
 
 Confirm who flies which circuit, brief the first go-around before the first circuit, and go flying.

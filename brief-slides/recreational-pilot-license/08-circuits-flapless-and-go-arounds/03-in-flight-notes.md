@@ -96,8 +96,8 @@ or some other preference. Each in-flight activity just describes the sequence to
 - Hold level until the recommended flaps-down climb speed
 - **Flap** up to the go-around setting **progressively** — not all at once
 - Positive rate established → clean up fully in stages → **re-trim** (expect a large trim change)
-- Controlled: **runway track**, unless ERSA or obstacles require otherwise (VFRG p. 280). Non-controlled: manoeuvre to **keep traffic in sight** (VFRG p. 249). Allow for wind; avoid wake turbulence
-- Radio call once safely climbing; re-enter on crosswind
+- Controlled: climb initially on the **runway track**, remain visual and **await ATC instructions** (VFRG p. 280). Non-controlled: manoeuvre to **keep traffic in sight** (VFRG p. 249). Allow for wind; avoid wake turbulence
+- Radio call once safely climbing. Controlled: ATC tells you where to go. Non-controlled: re-enter the circuit when safe, e.g. on crosswind
 
 > Practise this before the baulked-landing version — same actions, more height to spare.
 
@@ -115,7 +115,7 @@ or some other preference. Each in-flight activity just describes the sequence to
 - Establish **at least level flight, then a positive climb**
 - Only then raise **flap** to the go-around setting; clean up in stages
 - Keep **straight** — directional control on/near the runway is the priority
-- Climb on runway track (controlled) or keeping traffic in sight (non-controlled); re-trim; rejoin the circuit
+- Climb on runway track and await ATC (controlled) or keep traffic in sight (non-controlled); re-trim; rejoin the circuit as ATC directs or, non-controlled, when safe
 
 > Demonstrate this one first; let the student perform it only once the in-air go-around is solid.
 

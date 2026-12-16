@@ -29,7 +29,7 @@ The AFH is the 2021 edition (FAA-H-8083-3C), chapter 9. The VFRG links are to ve
 Where the reading and the theory deck put things differently:
 - The AFH's stabilised approach (p. 9-6) has seven criteria: glide path, heading, airspeed, configuration, descent rate, power setting, and briefings and checklists, by 500 ft above the aerodrome. The deck's gates are the first five, with "alignment" for heading, plus the VFRG's runway clear (p. 249). Why the other two are left out is in the note on its "The go-around is the default" slide.
 - The AFH calls the go-around's principles Power, Attitude, Configuration, and sets the climb attitude and a rough trim before the flap comes up (p. 9-11). This lesson says Power, Attitude & Flap, Trim, with the trim last. Topic 3 tells the student that their POH's order is the one to fly.
-- Which way to go around: at a non-controlled aerodrome, the VFRG (p. 249) has the go-around manoeuvre to keep other traffic in sight, which may mean moving to one side of the runway. At a controlled aerodrome, it is initially on the runway track (p. 280). The deck says both; see the note on its "Flying the go-around safely" slide.
+- Which way to go around: at a non-controlled aerodrome, the VFRG (p. 249) has the go-around manoeuvre to keep other traffic in sight, which may mean moving to one side of the runway. At a controlled aerodrome, it is initially on the runway track, staying visual and awaiting ATC instructions (p. 280). The deck says both; see the note on its "Flying the go-around safely" slide.
 
 Topic 3's question 5 needs the POH of the aeroplane the student will fly. Check their answers against it.
 

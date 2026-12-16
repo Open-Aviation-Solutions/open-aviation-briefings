@@ -272,10 +272,10 @@ TODO image: a profile of the go-around from the decision point to the climb-out,
 
 # Flying the go-around safely
 
-- **Which way:** at a controlled aerodrome, climb on the **runway track** unless ERSA or obstacles require otherwise (VFRG p. 280). At a non-controlled one, **manoeuvre to keep traffic in sight** — right, left or on the centreline (VFRG p. 249).
+- **Which way:** in controlled airspace, **climb initially on the runway track, remain visual and await ATC instructions** (VFRG p. 280). At a non-controlled aerodrome there is no ATC to wait for: **manoeuvre to keep traffic in sight** — right, left or on the centreline (VFRG p. 249).
 - **Allow for wind** during the go-around and rejoin.
 - **Avoid wake turbulence** — propeller wash, rotor wash or jet blast from the aircraft ahead; stay at or above its path and rejoin upwind of it.
-- **Prioritise: aviate, navigate, communicate** — fly the aeroplane and climb first; make the radio call once safely climbing; re-enter on **crosswind**.
+- **Prioritise: aviate, navigate, communicate** — fly the aeroplane and climb first; make the radio call once safely climbing. At a non-controlled aerodrome, re-enter the circuit when it is safe to do so, for example on **crosswind**; at a controlled one, ATC tells you where to go.
 
 > Climb, clean up, keep the traffic in sight — then talk. The wing needs you before the radio does.
 
@@ -369,7 +369,7 @@ Underpinning knowledge: "causes of loss of control of aeroplane on landing" [A4 
 | **Flapless — why** | Flap failure, strong/gusty crosswind, or practice. Not an emergency. |
 | **Flapless — how** | Flatter path, higher speed, flown with power. Longer float, longer landing distance. |
 | **Go-around decision** | Every approach may not land. Gates: glide path, alignment, speed, configuration, descent rate, runway clear. |
-| **Go-around actions** | Full power · Attitude · Flap up progressively · Climb & re-trim. Runway track (controlled) or keep traffic in sight (non-controlled). |
+| **Go-around actions** | Full power · Attitude · Flap up progressively · Climb & re-trim. Controlled: runway track, await ATC. Non-controlled: keep traffic in sight, re-enter. |
 | **Priority** | Aviate → Navigate → Communicate. Fly first, talk later. |
 | **Wake turbulence** | Stay at/above the path ahead; avoid prop/rotor wash and jet blast. |
 | **Baulked landing** | Go around without hesitation; don't pitch into the ground; level then climb before flap up. |
