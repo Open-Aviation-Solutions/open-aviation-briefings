@@ -14,7 +14,7 @@ _CASA Recreational Pilot License (Aeroplane) — Lesson 6, Pre-flight Briefing_
 
 All text and presenter notes in this briefing are licensed under [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [More info](https://openaviation.solutions/licensing)
 
-<!-- Short brief immediately before the flight (~0.3 hr). The long briefing (theory parts 1 and 2) has already been completed. Purpose: review risk, confirm essential knowledge, walk the flight sequence, and re-anchor airmanship items that matter most in the circuit — hand-over technique, lookout, and the go-around decision. -->
+<!-- Short brief immediately before the flight (~0.3 hr). The pre-lesson workbook and the long briefing (theory) have already been completed. Purpose: review risk, confirm essential knowledge, walk the flight sequence, and re-anchor airmanship items that matter most in the circuit — hand-over technique, lookout, and the go-around decision. -->
 
 ---
 
