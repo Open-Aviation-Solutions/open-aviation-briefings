@@ -102,7 +102,7 @@ About 29 minutes, within the 0.5 hr long briefing. The limits, the windsock, the
 
 By the end of this session, our aim is to be able to:
 
-- **Identify** the crosswind limits that apply to us — the aeroplane's, the school's and your own — from your workbook
+- **Identify** the crosswind limits that apply to us — the POH's maximum demonstrated crosswind, the school's limits and your personal limit — from your workbook
 - **Approximate** the crosswind component for a given wind direction and speed, with the clock code
 - **Describe** the method for correcting drift on approach and landing: crab, then align in the flare
 - **Explain** the correct crosswind technique for each phase: taxi, take-off roll, lift-off, approach, touchdown, and landing roll
@@ -126,7 +126,7 @@ Answers to listen for: the POH figure for your aeroplane, and that it's what was
 
 Windsock: half out is about 15 kt, and at 30° to the runway half of it is crosswind, so about 7–8 kt (VFRG pp. 89 and 90). A windsock swinging rapidly in direction or angle means gusts, to be treated with caution: the crosswind isn't constant, and a gust can push the aeroplane sideways in the flare, so it's a day to have the go-around ready. Ask, too, whether the windsock agrees with the AWIS or ATIS wind, and which side the crosswind is from for the runway in use.
 
-Clock code: 45° is three-quarters, so about 15 kt of crosswind (exactly 14); the headwind is 20 × cos 45°, about 14 kt.
+Clock code: 45° is three-quarters, so about 15 kt of crosswind (exactly 14); for the headwind, the clock code on 90° − 45° = 45° is also three-quarters, about 15 kt (exactly 20 × cos 45°, 14 kt). The workbook teaches the headwind on 90° − θ, and 180° − θ (a tailwind) when the angle is over 90°; this follows from the formulas (cos θ = sin(90° − θ)) rather than from the PHAK's or AFH's component charts, which stop at 90°.
 
 Taxiing (AFH Figure 2-15, nosewheel aeroplane): a quartering tailwind from the left — control wheel to the right, away from the wind, and elevator down (control forward). The taxiing slide in the next section practises the four cases.
 
@@ -313,7 +313,7 @@ From your workbook: hold the controls in the right position for the wind the who
 
 Use a physical 3D model to help work through these.
 
-Answers (AFH pp. 2-19 and 2-20, Figure 2-15, nosewheel aeroplane): quartering headwind — control wheel into the wind (upwind aileron up), elevator neutral; quartering tailwind — control wheel away from the wind (upwind aileron down), elevator down (control forward). The quartering tailwind is the dangerous case: the wind can get under the tail and the wing and nose the aeroplane over. The aeroplane tends to weathervane into wind; steer with rudder and nosewheel steering, using the brakes only as needed, and taxi slowly.
+Answers (AFH pp. 2-19 and 2-20, Figure 2-15, nosewheel aeroplane): quartering headwind — control wheel into the wind (upwind aileron up), elevator neutral; quartering tailwind — control wheel away from the wind (upwind aileron down), elevator down (control forward). The quartering tailwind is the dangerous case: the wind can get under the tail and the wing and nose the aeroplane over. The aeroplane tends to weathervane into wind; steer with rudder and nosewheel steering, using the brakes only as needed, and taxi slowly. Some types have no nosewheel steering and are turned with the brakes (AFH p. 2-20); check your own aeroplane, and accept that answer from a student who flies one.
 
 Call out a few wind scenarios and have the student physically move the control wheel to the correct position, then set the controls before releasing the brakes. The control-position rules matter most in gusty, strong conditions and for high-wing types.
 

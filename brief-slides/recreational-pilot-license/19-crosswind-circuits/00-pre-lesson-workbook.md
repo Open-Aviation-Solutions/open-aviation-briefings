@@ -26,7 +26,7 @@ All links were checked when this workbook was written (YouTube links via the oEm
 
 The VFRG links are to version 8.3, where the PDF page is the printed page plus 12. If CASA publishes a new version, the page numbers will change.
 
-Topic 1 asks the student for their aeroplane's maximum demonstrated crosswind and your school's crosswind limits. Have the POH (or a copy of the page) available to them, and know your school's limits before the lesson. The FAA's handbooks describe the POH figure as what was demonstrated in certification testing, while the CASA VFRG speaks of the aircraft's "crosswind limitation in the AFM" (p. 242): what the POH itself says is the answer to give, so check its wording.
+Topic 1 asks the student for their aeroplane's maximum demonstrated crosswind and your school's crosswind limits. Have the POH (or a copy of the page) available to them, and know your school's limits before the lesson. If your aeroplane's POH gives no figure, the student has been told to ask you, so know what you'll tell them. The FAA's handbooks describe the POH figure as what was demonstrated in certification testing, while the CASA VFRG speaks of the aircraft's "crosswind limitation in the AFM" (p. 243): what the POH itself says is the answer to give, so check its wording. The VFRG page topic 2 assigns (p. 89) also calls it "the maximum crosswind limit of the aircraft", so be ready to explain the difference between a figure demonstrated in testing and a limitation, and what your POH makes it.
 
 Topic 4 follows the FAA's control positions for a nosewheel aeroplane (AFH Figure 2-15). A tailwheel aeroplane holds the elevator differently into wind; if the student flies one, tell them.
 
@@ -36,7 +36,7 @@ Topic 4 follows the FAA's control positions for a nosewheel aeroplane (AFH Figur
 
 # 1. Crosswind limits
 
-Before any crosswind take-off or landing, three limits matter: what your aeroplane has been shown to handle, what your school allows, and what you're ready for today. An aeroplane type is flight tested in crosswinds before it is certified, and its Pilot's Operating Handbook (POH) gives the **maximum demonstrated crosswind**: the strongest crosswind in which it was shown to be controllable in that testing. Your school may set its own limits, and you set a **personal limit**, lowest of the three while you're learning.
+Before any crosswind take-off or landing, three limits matter: what your aeroplane has been shown to handle, what your school allows, and what you're ready for today. Your Pilot's Operating Handbook (POH) will usually give a **maximum demonstrated crosswind**: the strongest crosswind in which the type was shown to be controllable in flight testing before certification. The handbook below says it "is included on a placard in airplanes certificated after May 3, 1962" (p. 9-19); if your POH gives none, ask your instructor. Your school may set its own limits, and you set a **personal limit**, lowest of the three while you're learning.
 
 **Watch (pick one):**
 - [Explaining the rules - Avoiding runway excursions](https://www.youtube.com/watch?v=riWfM4xY2KY) — CASA (Australian), about 2 minutes.
@@ -71,7 +71,7 @@ On a day with a crosswind, the **windsock** shows you the wind at the runway its
 - [How to read a windsock - GoFly Fix](https://www.youtube.com/watch?v=_qCJfOdYLME) — GoFly Online (Australian), about 6 minutes.
 
 **Read:**
-- CASA [Visual Flight Rules Guide](https://www.casa.gov.au/sites/default/files/2022-02/visual-flight-rules-guide.pdf#page=101) — *Wind speed and direction* and the *Windsock interpretation* figure, pages 89 and 90.
+- CASA [Visual Flight Rules Guide](https://www.casa.gov.au/sites/default/files/2022-02/visual-flight-rules-guide.pdf#page=101) — *Wind speed and direction* and the *Windsock interpretation* figure, pages 89 and 90. Page 89 speaks of the aircraft's "maximum crosswind limit": compare it with what your POH calls its figure in topic 1.
 
 **Answer:**
 
@@ -93,7 +93,7 @@ Only the part of the wind **across** the runway pushes you sideways: the **cross
 
 $$\text{Crosswind} = \text{Wind speed} \times \sin\theta \qquad \text{Headwind} = \text{Wind speed} \times \cos\theta$$
 
-In the cockpit, the **clock code** estimates it: read the angle in degrees as minutes on a clock. 15° is a quarter of the hour, so about a quarter of the wind is crosswind; 30° is half; 45° three-quarters; 60° or more, all of it. (The exact values, $\sin\theta$, are 0.26, 0.5, 0.71 and 0.87.) If the angle is more than 90°, the wind is from behind, and the part along the runway is a tailwind.
+In the cockpit, the **clock code** estimates it: read the angle in degrees as minutes on a clock. 15° is a quarter of the hour, so about a quarter of the wind is crosswind; 20° a third; 30° half; 45° three-quarters; 60° or more, all of it. (The exact values, $\sin\theta$, are 0.26, 0.34, 0.5, 0.71 and 0.87.) For the **headwind**, use the clock code on 90° minus the angle, since $\cos\theta = \sin(90^\circ - \theta)$: at 30° off the runway, read 60°, so all of it is headwind (exactly 0.87). If the angle is more than 90°, the wind is from behind: work with 180° minus the angle instead, and the part along the runway is a **tailwind**.
 
 **Watch (pick one):**
 - [Ask Uncle Phil: The Crosswind Component when taking off or landing](https://www.youtube.com/watch?v=_t9G1ffBCwk) — Phil Unicomb Aviation, under 3 minutes.
@@ -135,7 +135,7 @@ The wind is already working on the aeroplane as you taxi. A wind from ahead trie
 
 3. Why is the elevator held **down** with the wind from behind? ________________________________
 
-4. In a crosswind, which way does the aeroplane tend to turn as you taxi, and what do you steer with? ________________________________
+4. In a crosswind, which way does the aeroplane tend to turn as you taxi, and what do you steer with in your aeroplane? ________________________________
 
 5. Apply it: the wind is from the north-east. You taxi north to the run-up bay, then turn round and taxi south. Where do you hold the control wheel and elevator on each leg? ________________________________
 

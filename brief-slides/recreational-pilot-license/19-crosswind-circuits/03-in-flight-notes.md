@@ -39,7 +39,7 @@ or some other preference. Each in-flight activity just describes the sequence to
 # Before starting the plane
 
 - Confirm today's AWIS / ATIS: wind direction ______ ° at ______ kt; crosswind component ______ kt
-- Confirm crosswind within aircraft, operator, and personal limits
+- Confirm crosswind within the POH's maximum demonstrated crosswind, the school's limits and the student's personal limit
 - Check fuel — C4.3 applies today: student observes or performs refuel as required
 - Confirm go-around threshold agreed in the pre-flight brief
 
