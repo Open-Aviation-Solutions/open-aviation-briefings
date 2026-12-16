@@ -16,7 +16,9 @@ All text and presenter notes in this briefing are licensed under [Creative Commo
 
 <!--
 
-This theory session covers crosswind limitations from take-off through to the after-landing roll, the crosswind component, and the two main techniques for correcting for drift during landing. The pre-flight brief and air exercise build directly on this content.
+This theory session covers crosswind technique from take-off through to the after-landing roll, and the method for correcting drift during landing. The pre-flight brief and air exercise build directly on this content.
+
+It pairs with a pre-lesson workbook the student completes beforehand (self-study videos and reading with fill-in questions) covering the crosswind limits (the POH's maximum demonstrated crosswind, the school's limits and their personal limit), reading the windsock, working out the crosswind and headwind components with the clock code, and the control positions for taxiing in a strong wind. Confirm it's done at the start: this deck builds on it rather than re-teaching it. If it wasn't done, allow extra time (see the note on the workbook slide).
 
 -->
 
@@ -81,13 +83,18 @@ The key message: we already correct for crosswind on downwind and base in every 
 # Theory Lesson Overview
 
 <briefing-overview plane-position="0" controls-start>
-  <briefing-topic label="Learning&#10;Objectives" time="1"></briefing-topic>
+  <briefing-topic label="Objectives&#10;&amp; Workbook" time="5"></briefing-topic>
   <briefing-topic label="Headwind vs&#10;Crosswind Circuits" time="4"></briefing-topic>
-  <briefing-topic label="Crosswind&#10;Limits" time="6"></briefing-topic>
-  <briefing-topic label="Taxiing with&#10;Strong Wind" time="4"></briefing-topic>
+  <briefing-topic label="Component&#10;&amp; Taxiing" time="5"></briefing-topic>
   <briefing-topic label="Crosswind&#10;Circuits" time="12"></briefing-topic>
   <briefing-topic label="Recap" time="3"></briefing-topic>
 </briefing-overview>
+
+<!--
+
+About 29 minutes, within the 0.5 hr long briefing. The limits, the windsock, the crosswind arithmetic and the taxiing control positions are in the workbook, so the live time goes on the technique.
+
+-->
 
 ---
 
@@ -95,11 +102,37 @@ The key message: we already correct for crosswind on downwind and base in every 
 
 By the end of this session, our aim is to be able to:
 
-- **Identify** the crosswind limitations that apply to our aircraft, operator, and personal standards
-- **Approximate** the crosswind component for a given wind direction and speed
+- **Identify** the crosswind limits that apply to us — the aeroplane's, the school's and your own — from your workbook
+- **Approximate** the crosswind component for a given wind direction and speed, with the clock code
 - **Describe** the method for correcting drift on approach and landing: crab, then align in the flare
 - **Explain** the correct crosswind technique for each phase: taxi, take-off roll, lift-off, approach, touchdown, and landing roll
 - ~~**Demonstrate**~~ **First experience of** taxiing, take-off, circuit and landing in a crosswind
+
+---
+
+# First — your workbook
+
+- What is our aeroplane's **maximum demonstrated crosswind**, and what does "demonstrated" mean? What's the school's limit for you, and your own for today?
+- The windsock is about **half out**, at **30°** to the runway: roughly how much crosswind?
+- Clock code: **20 kt** at **45°** to the runway. How much crosswind, and how much headwind?
+- Taxiing with a **quartering tailwind** from the left: where are the control wheel and the elevator?
+- Any questions about the workbook?
+
+<!--
+
+This is the revision element for the workbook. Confirm it was actually completed and clear up anything that didn't land before moving on. Keep it brisk, drawing answers out of the student rather than reading the workbook back to them.
+
+Answers to listen for: the POH figure for your aeroplane, and that it's what was shown to be controllable in certification flight testing (AFH pp. 9-18 and 9-19; the FAA standard has it demonstrated in 90° crosswinds up to 0.2 × the stall speed in the landing configuration). Know how your POH words it, and your school's limits, before the lesson. If the crosswind is beyond any of the three limits: another runway more into wind, wait for the wind to change, go to another aerodrome, or don't go. Emphasise: setting a personal limit is good airmanship, not weakness; the pre-flight brief sets today's.
+
+Windsock: half out is about 15 kt, and at 30° to the runway half of it is crosswind, so about 7–8 kt (VFRG pp. 89 and 90). A windsock swinging rapidly in direction or angle means gusts, to be treated with caution: the crosswind isn't constant, and a gust can push the aeroplane sideways in the flare, so it's a day to have the go-around ready. Ask, too, whether the windsock agrees with the AWIS or ATIS wind, and which side the crosswind is from for the runway in use.
+
+Clock code: 45° is three-quarters, so about 15 kt of crosswind (exactly 14); the headwind is 20 × cos 45°, about 14 kt.
+
+Taxiing (AFH Figure 2-15, nosewheel aeroplane): a quartering tailwind from the left — control wheel to the right, away from the wind, and elevator down (control forward). The taxiing slide in the next section practises the four cases.
+
+If the workbook wasn't done, take a few extra minutes here to cover it verbally rather than skip it — the slides ahead assume it.
+
+-->
 
 ---
 
@@ -212,122 +245,17 @@ Draw this as a quick sketch on the whiteboard if helpful: the runway, the wind a
 
 Contrast this with the into-wind circuit two slides back: the wind is now almost square across runway 35, so every leg needs work. The take-off and landing roll along the runway feel the full crosswind — into-wind aileron and rudder to hold the centreline. Upwind and final need a crab to hold the extended centreline. The crosswind leg is now into a headwind while the base leg has a tailwind, so the base turn comes up fast and must be anticipated to avoid overshooting final. On downwind the crosswind pushes the aircraft toward the runway, so crab into wind to hold circuit spacing.
 
-This is the same strong wind as the into-wind slide, just rotated 90° — a deliberately strong example so the corrections are obvious. A direct crosswind this strong would, of course, exceed the limits we cover next.
+This is the same strong wind as the into-wind slide, just rotated 90° — a deliberately strong example so the corrections are obvious. A direct crosswind this strong would, of course, exceed the limits from the workbook.
 
 -->
 
 ---
 
-# Waypoint 2 — Crosswind Limits
+# Waypoint 2 — Component & Taxiing
 
 <briefing-overview plane-position="1" controls></briefing-overview>
 
-<!-- Click Direct-To to arrive at Crosswind Limits. -->
-
----
-
-# The Maximum Demonstrated Crosswind
-
-Every aircraft's Pilot's Operating Handbook (POH) states a **maximum demonstrated crosswind component**:
-
-- The crosswind value at which the manufacturer's test pilot demonstrated **control of the aircraft** during take-off and landing
-- It is **not a structural limit** — it is an engineering test data point
-- Exceeding it places the aircraft outside the manufacturer's demonstrated experience
-- Most light training aircraft: **15–17 kt** — check your aircraft's POH
-
-> Treat the maximum demonstrated crosswind as an **operational limit**, not a challenge to reach.
-
-<!--
-
-Check your aircraft's POH before the lesson and know the specific figure. Ask the student: "What is our aircraft's maximum demonstrated crosswind?" — they should know this before stepping to the aircraft.
-
--->
-
----
-
-# Three Limits That Apply to Every Crosswind Flight
-
-Before every crosswind flight, check **all three**:
-
-| Limit | Source | Notes |
-|-------|--------|-------|
-| **Aircraft limit** | POH — max demonstrated crosswind | Upper bound on any day |
-| **Operator limit** | School or company ops manual | Can be more conservative than POH, but not less conservative |
-| **Personal limit** | Your own experience and currency | Lower again in early training |
-
-> If any one of these is exceeded by the forecast crosswind, use an alternate runway or don't fly.
-
-Check your aircraft's **POH** before this flight for the specific figure.
-
-<!--
-
-Emphasise: setting a personal limit is good airmanship, not weakness. For a student at this stage, 8–10 kt may be a sensible personal starting point, rising with experience.
-
-A useful PAVE question: "Does today's crosswind fit within all three limits?"
-
--->
-
----
-
-# Reading the Windsock
-
-![right large A windsock at several angles of extension, showing how the droop indicates wind strength: fully horizontal in a strong wind through to limp when calm.](/brief-assets/recreational-pilot-license/19-crosswind-circuits/windsock-windstrength-angles.png)
-
-The windsock gives **real-time wind at the runway threshold** — check it before every approach:
-
-- **Direction** — the open end of the sock faces into wind; the tail trails downwind
-- **Speed** — fully extended horizontally ≈ 25–30 kt; drooping at 45° ≈ 15 kt; limp ≈ calm
-- **Crosswind angle** — if the sock is at 90° to the runway, wind is fully across the runway
-
-> See page 22 of CASA's [Advisory Circular 91.02](https://www.casa.gov.au/guidelines-aeroplanes-mtow-not-exceeding-5-700-kg-suitable-places-take-and-land) for an official windsock diagram or the related [CASA youtube video](https://www.youtube.com/watch?v=yKDHDXv6Uis).
-
----
-
-# Reading the Windsock
-
-**Before take-off and before every circuit**, check the windsock:
-
-![right medium A labelled right-angle triangle showing the hypotenuse, opposite and adjacent sides — the sine relationship behind the crosswind-component formula.](/brief-assets/recreational-pilot-license/19-crosswind-circuits/trigonometry-triangle.svg)
-
-1. Is the direction consistent with AWIS / ATIS?
-2. Which direction is the crosswind coming from — left or right of the runway?
-3. Is the sock oscillating? Gusty conditions require a go-around mindset from the start.
-
-
-<!--
-
-Ask the student: "If you're on final for Runway 18 and the windsock is pointing to the east — is the crosswind from the left or the right?"
-
-The sock pointing perpendicular to the runway = 100% crosswind, zero headwind component.
-
-Gusty conditions add complexity: the crosswind component is not constant, and the aircraft can be suddenly pushed sideways mid-flare. Reinforce the go-around threshold for gusty days.
-
-BEFORE the next slide, use the opportunity to review trigonometric identities sin and cos.
-
--->
-
----
-
-# The Crosswind Component
-
-The **crosswind component** is the part of the wind acting at 90° to the runway:
-
-$$\text{Crosswind component} = \text{Wind speed} \times \sin(\text{angle between wind and runway})$$
-
-| Wind speed | Angle to runway | Crosswind component |
-|-----------|----------------|-------------------|
-| 20 kt | 30° | 20 × sin(30°) = **10 kt** |
-| 20 kt | 45° | 20 × sin(45°) = **14 kt** |
-| 20 kt | 60° | 20 × sin(60°) = **17 kt** |
-| 20 kt | 90° | 20 × sin(90°) = **20 kt** (entire wind is crosswind) |
-
-Do you remember the **rule of thumb using the "clock" hack**?
-
-<!--
-
-PHAK Ch 11 covers the crosswind component chart. AFH Ch 6 (Crosswind Takeoff) and Ch 9 (Crosswind Approach and Landing) cover technique.
-
--->
+<!-- Click Direct-To to arrive at Component & Taxiing. -->
 
 ---
 
@@ -342,6 +270,8 @@ PHAK Ch 11 covers the crosswind component chart. AFH Ch 6 (Crosswind Takeoff) an
 ></crosswind-clock>
 
 <!--
+
+From the workbook: the student has worked through the clock code and the sine values (topic 3), and been given the link to this same component. Use it here as a quick check, with the student calling the answers.
 
 Drag the dial to set the wind direction and use the slider for strength. Set the angle to 15°, 30°, 45° and 60° in turn and let the student read the clock estimate before revealing the exact sine value. Note how the clock over-reads at the larger angles — the safe way to be wrong, since it plans for slightly more crosswind than there really is.
 
@@ -369,44 +299,31 @@ Reinforce: the same crosswind that causes a gentle drift correction on downwind 
 
 ---
 
-# Waypoint 3 — Taxiing with strong wind
+# Taxiing in a Strong Wind — Your Turn
 
-<briefing-overview plane-position="2" controls></briefing-overview>
+From your workbook: hold the controls in the right position for the wind the whole time you taxi, and change them as you turn.
 
-<!-- Click Direct-To to arrive at Taxiing with strong wind. -->
-
----
-
-# Taxiing in a Strong Wind
-
-The wind is already working on the aircraft before you reach the runway — hold the flight controls in the correct position for the wind the whole time you taxi:
-
-| Wind is... | Control wheel / aileron | Elevator |
-|-----------|-------------------------|----------|
-| **Quartering from ahead** (headwind) | **Into** the wind | Neutral |
-| **Quartering from behind** (tailwind) | **Away** from the wind | **Forward (down)** |
+- Your instructor calls a wind — **quartering from ahead or behind, left or right** — and you set the **control wheel** and **elevator**
+- Which case is the dangerous one, and why?
+- Which way will the aeroplane try to turn, and what do you steer with?
 
 > Keep the upwind wing held down and stop the wind getting under the tail.
-
-- Taxi **slowly** — a strong quartering tailwind combined with braking can nose a light aircraft over
-- Expect the aircraft to **weathervane** into wind; lead with rudder and use differential braking if needed
-- **Set the controls before you move**, and keep adjusting as you turn and the wind's angle changes
 
 <!--
 
 Use a physical 3D model to help work through these.
 
-The control-position rules matter most in gusty, strong conditions and for high-wing types. Ask the student to name the wind's quadrant relative to the nose and set the controls before releasing the brakes.
+Answers (AFH pp. 2-19 and 2-20, Figure 2-15, nosewheel aeroplane): quartering headwind — control wheel into the wind (upwind aileron up), elevator neutral; quartering tailwind — control wheel away from the wind (upwind aileron down), elevator down (control forward). The quartering tailwind is the dangerous case: the wind can get under the tail and the wing and nose the aeroplane over. The aeroplane tends to weathervane into wind; steer with rudder and nosewheel steering, using the brakes only as needed, and taxi slowly.
 
-The quartering tailwind is the dangerous case: forward elevator keeps the wind from lifting the tail, and slow speed prevents nosing over under braking. Call out a few wind scenarios and have the student physically move the control wheel to the correct position.
+Call out a few wind scenarios and have the student physically move the control wheel to the correct position, then set the controls before releasing the brakes. The control-position rules matter most in gusty, strong conditions and for high-wing types.
 
 -->
 
 ---
 
-# Waypoint 4 — Crosswind Circuits
+# Waypoint 3 — Crosswind Circuits
 
-<briefing-overview plane-position="3" controls></briefing-overview>
+<briefing-overview plane-position="2" controls></briefing-overview>
 
 <!-- Click Direct-To to arrive at Crosswind Circuits. -->
 
@@ -587,9 +504,9 @@ Less flap is a trade-off: a faster, flatter approach with more positive control 
 
 ---
 
-# Waypoint 5 — Recap
+# Waypoint 4 — Recap
 
-<briefing-overview plane-position="4" controls></briefing-overview>
+<briefing-overview plane-position="3" controls></briefing-overview>
 
 <!-- Click Direct-To to arrive at Recap. -->
 
@@ -611,8 +528,8 @@ Less flap is a trade-off: a faster, flatter approach with more positive control 
 
 | Topic | Key principle |
 |-------|--------------|
-| **Crosswind limits** | Check aircraft (POH), operator, and personal limits — all three |
-| **Crosswind component** | Wind speed × sin(angle to runway); or use the POH crosswind chart or clock approximation |
+| **Crosswind limits** | Check all three: the POH's maximum demonstrated crosswind, the school's limits, and your personal limit |
+| **Crosswind component** | Wind speed × sin(angle to runway); or the clock code, or a crosswind component chart |
 | **Taxiing** | Control wheel into a quartering headwind, away from a quartering tailwind; taxi slowly |
 | **Correcting drift** | Crab down final; in the flare align with rudder and drop the upwind wing slightly; upwind wheel first |
 | **Landing roll** | Progressive into-wind aileron; rudder to prevent weathervaning; technique continues until stopped |
@@ -635,7 +552,7 @@ Can you:
 
 # Arrival
 
-<briefing-overview plane-position="5" controls></briefing-overview>
+<briefing-overview plane-position="4" controls></briefing-overview>
 
 ---
 
