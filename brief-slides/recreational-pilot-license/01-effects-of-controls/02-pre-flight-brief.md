@@ -14,7 +14,7 @@ _CASA Recreational Pilot License (Aeroplane) — Lesson 1, Pre-flight Briefing_
 
 All text and presenter notes in this briefing are licensed under [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [More info](https://openaviation.solutions/licensing)
 
-<!-- This is the short brief immediately before the flight — approximately 0.3 hours. The long briefing (theory) has already been completed. Purpose: review the flight sequence, confirm essential knowledge, reinforce airmanship and threat/error management. Keep it tight — the student is eager to fly. -->
+<!-- This is the short brief immediately before the flight — approximately 0.3 hours. The pre-lesson workbook and the long briefing (theory) have already been completed. Purpose: review the flight sequence, confirm essential knowledge, reinforce airmanship and threat/error management. Keep it tight — the student is eager to fly. -->
 
 ---
 
