@@ -49,7 +49,7 @@ Just like your hand, the wing **deflects a mass of air downwards** resulting in 
 
 ![right large A diagram showing a wing deflecting a mass of air downwards to generate lift](/brief-assets/recreational-pilot-license/03-climbing-and-descending/deflection-and-lift.svg)
 
-You can see more detail about this in the 3-minute Veritasium episode [How does a wing *actually* work?](https://www.youtube.com/watch?v=aFO4PBolwFg)
+You can see more detail about this in the 3-minute Veritasium episode [How Does A Wing Actually Work?](https://www.youtube.com/watch?v=aFO4PBolwFg)
 
 ---
 
@@ -89,7 +89,7 @@ By the end of this session, our aim is to be able to:
 - **Explain why** the best angle and best rate of climb happen at different speeds
 - **Interpret** the instruments during climbs and descents
 
-Later in our flight we'll get to experience and practise each climb and descent.
+Later in our flight we'll fly the climbs and descents, and see a short best-angle climb.
 
 <!--
 Return to these at the recap. Ask the student to answer each from memory before revealing.
@@ -102,12 +102,12 @@ Return to these at the recap. Ask the student to answer each from memory before 
 - Name the **three types of climb**, and your aeroplane's $V_X$ and $V_Y$
 - Name the **three types of descent**, and your aeroplane's best glide speed
 - What are the **entry** and **level-off** sequences for a climb, and for a descent?
-- Name **two things** that make the aeroplane climb less well than the book says
+- Name **two things** that make the aeroplane climb less well than the POH's figures for a standard day
 
 <!--
 Confirm the workbook was actually completed, and clear up anything that didn't land before moving on. If it wasn't done, take a few extra minutes here to cover the speeds (from the POH) and the PAT/APT sequences verbally rather than skip them — the in-flight exercise depends on both.
 
-Check the POH speeds against what you'll fly today. Warrior 151 examples: VX 63 KIAS, VY 75 KIAS, cruise climb 87 KIAS, best glide 73 KIAS.
+Check the POH speeds against what you'll fly today. If the student's POH doesn't list a normal (cruise) climb speed (the Warrior's doesn't), give them the one your school uses; the workbook tells them you will. Warrior 151 examples: VX 63 KIAS, VY 75 KIAS, cruise climb 87 KIAS, best glide 73 KIAS.
 -->
 
 ---
@@ -364,7 +364,9 @@ The climb level-off is APT because we need the speed to build before reducing po
 
 Start levelling off at about 10% of the rate of climb or descent: 50 ft before the target at 500 ft/min.
 
-ALAP: three of the four steps keep eyes outside. Only Performance requires a glance at the instruments.
+ALAP: three of the four steps keep eyes outside. Only Performance requires a glance at the instruments: RPM, airspeed and altimeter.
+
+The FAA Airplane Flying Handbook (chapter 3) does both differently from this lesson, and a student who did the reading may ask. It enters a climb by raising the nose "while simultaneously increasing engine power" (page 3-19), and levels off from a descent by "raising the nose and adding power" together (page 3-21). This lesson keeps power first for both (PAT); the workbook tells the student so beside its reading. The climb level-off (APT) matches the handbook.
 -->
 
 ---

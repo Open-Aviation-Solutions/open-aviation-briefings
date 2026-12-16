@@ -24,7 +24,7 @@ All text in this workbook is licensed under [Creative Commons BY-SA 4.0](https:/
 
 All links were checked when this workbook was written (YouTube links via the oEmbed API; the FAA handbook chapters and the Boldmethod article by fetching them), but re-check them before printing for students, as they may have changed since. The videos' titles, lengths and descriptions were checked, but they haven't been watched in full.
 
-The FAA Airplane Flying Handbook doesn't use the PAT and APT names, and it levels off from a descent by raising the nose and adding power together. Topic 3 gives the sequences as this lesson teaches them, so the reading there is background for the *why*.
+The FAA Airplane Flying Handbook doesn't use the PAT and APT names. It enters a climb by raising the nose "while simultaneously increasing engine power" (page 3-19), and levels off from a descent by "raising the nose and adding power" together (page 3-21). Topic 3 gives the sequences as this lesson teaches them (power first for both), and a note beside its reading tells the student so; the reading there is background for the *why*.
 
 -->
 
@@ -50,6 +50,8 @@ There's more than one way to climb. Which one you choose depends on whether you 
 | Best rate ($V_Y$) | ____________ | ________ | ____________ |
 | Normal (cruise) climb | — | ________ | ____________ |
 
+If your POH doesn't list a normal (cruise) climb speed, your instructor or flying school will give you one.
+
 2. What power does your POH say to use in the climb? ________________________________
 
 3. Give **two** reasons the normal climb is flown a little faster than $V_Y$: ________________________________
@@ -62,7 +64,7 @@ There's more than one way to climb. Which one you choose depends on whether you 
 
 # 2. Three types of descent
 
-Just as there are three types of climb, there are three types of descent. The **glide** matters most: it's what you'll fly if the engine ever stops.
+Just as there are three types of climb, there are three types of descent. The **glide** matters most: it's what you'll fly if the engine ever stops. The **approach descent** is the one you'll fly in the circuit: on base and final the descent is made with reduced power, and flap is extended in stages (FAA Airplane Flying Handbook, Chapter 9, page 9-2). The reading lists a different set of descent types; its *partial power descent* is your cruise descent.
 
 **Watch:**
 - [How far can airplane glide?](https://www.youtube.com/watch?v=klqXonOpPB0) — Flight Club (Australian), under 5 minutes. The best glide speed, and why it's neither too fast nor too slow.
@@ -101,13 +103,13 @@ Every climb and descent starts and ends with a short sequence of **power**, **at
 | Descent entry | **PAT** | Reduce power, hold the nose up until the speed reduces, lower the nose to the descent attitude, trim |
 | Descent level-off | **PAT** | Cruise power, raise the nose to the level attitude, trim |
 
-While you're climbing or descending, you keep repeating a work cycle called **ALAP**: Attitude, Lookout, Attitude, Performance.
+While climbing or descending, you repeat the **ALAP** work cycle: Attitude, Lookout, Attitude, Performance (a glance at the RPM, airspeed and altimeter).
 
 **Read:**
-- FAA [Airplane Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf) — *Establishing a Climb* and the level-off that follows it (pages 3-18 to 3-20), and the last paragraphs of *Glides* on entering a glide (page 3-23).
+- FAA [Airplane Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf) — *Establishing a Climb* and its level-off (pages 3-18 to 3-20), and entering a glide at the end of *Glides* (page 3-23). The handbook adds power and raises the nose together; this lesson uses PAT and APT.
 
 **Watch (optional):**
-- [NEW RPC Lesson 3: Climbing and Descending (pre-flight briefing)](https://www.youtube.com/watch?v=BqYuNKIHKzk) — GoFly Online (Australian), 26 minutes. A complete briefing for this same lesson.
+- [NEW RPC Lesson 3: Climbing and Descending (pre flight briefing)](https://www.youtube.com/watch?v=BqYuNKIHKzk) — GoFly Online (Australian), 26 minutes. A complete briefing for this same lesson.
 
 **Answer:**
 
@@ -125,14 +127,14 @@ While you're climbing or descending, you keep repeating a work cycle called **AL
 
 # 4. What changes your climb and glide
 
-The figures in the POH are for one set of conditions. On the day you fly, the aeroplane's weight, the air and the wind all change what it can do.
+The POH's figures are for stated conditions, such as the standard atmosphere; its performance charts correct them for other temperatures and pressures (Pilot's Handbook, page 11-2). A headwind slows you over the ground, as in the glide (Airplane Flying Handbook, page 3-23): you climb more steeply over the ground, at the same rate of climb.
 
 **Read:**
 - FAA [Pilot's Handbook of Aeronautical Knowledge, Chapter 11](https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf) — the sections *Climb Performance* and *Climb Performance Factors* (pages 11-6 to 11-8), and the opening of *Density Altitude* (page 11-2).
-- The last part of *Glides* in the Airplane Flying Handbook again (page 3-23), on weight, flap and wind.
+- *Glides* in the Airplane Flying Handbook (page 3-23): weight, flap and wind.
 
 **Watch (optional):**
-- [How to calculate Performance, Weight and Balance Part 1: Aircraft Performance](https://www.youtube.com/watch?v=P_G08Afxygw) — GoFly Online (Australian), under 6 minutes. The first of five short videos on performance.
+- [How to calculate Performance, Weight and Balance Part 1: Aircraft Performance](https://www.youtube.com/watch?v=P_G08Afxygw) — GoFly Online (Australian), under 6 minutes; the first of five.
 
 **Answer:**
 
@@ -149,7 +151,7 @@ The figures in the POH are for one set of conditions. On the day you fly, the ae
 
 3. Why should you watch the **engine temperatures and pressures** during a long climb? ________________________________
 
-4. Apply it: it's a hot summer afternoon, the aerodrome is well above sea level, and you have two people on board and full tanks. Will you climb as well as the POH says? What could you do about it? ________________________________
+4. Apply it: a hot afternoon, a high aerodrome, two on board and full tanks. Will you climb as well as the POH's figure for a standard day (15 °C at sea level)? Where in the POH is today's figure, and what could you do? ________________________________
 
 <!-- TODO (instructor): the GoFly performance video is optional; delete it if the reading is enough. -->
 
@@ -161,10 +163,10 @@ In the theory brief you'll work out together *why* the best angle and best rate 
 
 **Watch (pick one):**
 - [Angle of climb vs rate of climb.](https://www.youtube.com/watch?v=St3TnTKACYw) — Flight Club (Australian), under 3 minutes.
-- [VX or VY? The Mystery Resolved in 60 Seconds](https://www.youtube.com/watch?v=CvGQ4vZtBC0) — Gold Seal Flight Training, under 3 minutes. A handy way to remember which is which.
+- [Vx or Vy? The Mystery Resolved in 60 Seconds](https://www.youtube.com/watch?v=CvGQ4vZtBC0) — Gold Seal Flight Training, under 3 minutes. A handy way to remember which is which.
 
 **Read (if you'd like more):**
-- [The Reason VX And VY Are Different Is Really Simple](https://www.boldmethod.com/learn-to-fly/performance/vx-vy/) — Boldmethod.
+- [The Reason Vx And Vy Are Different Is Really Simple, And Here's Why...](https://www.boldmethod.com/learn-to-fly/performance/vx-vy/) — Boldmethod.
 
 **Answer:**
 
@@ -181,6 +183,6 @@ In the theory brief you'll work out together *why* the best angle and best rate 
 - Bring your completed answers (printed, or your notebook), including the **POH speeds** from topics 1 and 2
 - You'll check through them with your instructor, who can help with anything that didn't make sense
 - From there, the live theory brief builds on this: what the four forces do in a climb and a descent, why best angle and best rate are different speeds, and what the instruments show you
-- In the air, you'll fly each climb and descent yourself, and feel how the aeroplane behaves at each speed
+- In the air, you'll fly the climbs and descents, see a short best-angle climb, and feel how the aeroplane behaves at each speed
 
 > The speeds and sequences are worth knowing by heart, but they all come from one idea: **Power + Attitude = Performance**. Set the power and the attitude, and the aeroplane does the rest.
