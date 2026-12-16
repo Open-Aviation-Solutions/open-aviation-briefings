@@ -59,11 +59,11 @@ Write the aim briefly on the board — it anchors the numbers and the technique 
 
 # Today's numbers — performance check
 
-This lesson lives or dies on the numbers. Do this part with the student's **own charts and today's forecast** in front of you.
+This lesson lives or dies on the numbers. The student practised on a sample chart in the workbook; now do it with their **own charts and today's forecast** in front of you.
 
-**Ask** — "Walk me through your take-off and landing distance for today. What did you correct for, and in what order?"
+**Ask** — "Walk me through your take-off and landing distance for today. What did you correct for?"
 
-**Expect** — pressure altitude / temperature → weight → wind component → surface / slope → safety factor. Listen for the *distance to 50 ft*, not just the ground run.
+**Expect** — pressure altitude and temperature, weight, wind component, surface and slope, in whatever order the chart and its notes take them, then the safety factor. Listen for the *distance to 50 ft*, not just the ground run.
 
 **Draw** — fill in today's figures:
 
@@ -72,7 +72,7 @@ This lesson lives or dies on the numbers. Do this part with the student's **own 
 - Landing weight: ______ &nbsp; Landing distance (50 ft): ______
 - Runway available (TODA / LDA): ______ &nbsp; Margin remaining: ______
 
-**Ask** — "Wind is ______ — what are the head and crosswind components?" (clock rule: 30° → ½, 45° → ¾, 60°+ → full)
+**Ask** — "Wind is ______ — what are the head and crosswind components?" (clock code: 30° → ½, 45° → ¾, 60°+ → full)
 
 **Expect** — a quick, confident split, and a check that the crosswind is within limits and the margin is sensible if the wind drops or swings.
 
